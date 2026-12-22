@@ -1,0 +1,327 @@
+FERROBLOOM / FOUNDRY 07
+
+Chenlong III-B (chenlong-iii-b.bin)
+Original FERROBLOOM design. Meshy-generated head and guard castings, Blender chassis and articulated petal mechanisms adapted for in-game use.
+
+Byakko 09-A (byakko-09a.bin, byakko-shoulder-09a.glb, byakko-leopard-01.bin)
+Original FERROBLOOM mechanical rig and Blender animation with Meshy shoulder plates. Additional movement curves derived from the Meshy Leopard animation library, retargeted for the mechanical joints and in-game contacts.
+
+Suzaku SU-16 (suzaku-16.bin)
+Original FERROBLOOM design. Meshy castings and Blender-authored armour, nine-petal mask and articulated feather waves adapted for play.
+Body and leg poses adapt "Animated Bird, Pigeon" by dudecon, CC BY 4.0. Joint remapping, retiming, ground contacts and in-place poses for FERROBLOOM.
+https://sketchfab.com/3d-models/animated-bird-pigeon-797d27b68af3453e865149435df6aa30
+https://creativecommons.org/licenses/by/4.0/
+
+Genbu salvage hull (genbu-salvage-v2.glb)
+Project concept and Meshy-generated base mesh. Runtime geometry, rig and mechanical components adapted for FERROBLOOM.
+
+Genbu pier (pier-hardware-067.glb) and landing (genbu-breach-067.mp4)
+Original FERROBLOOM Blender hardware and reference frames. Two original Higgsfield Kling 4.5 Preview shots edited for the landing.
+Additional creature sounds from Mirelo Text to Audio. Original instrumental cue (song-breach-067.mp3) generated with ElevenLabs Music v2.5 through Higgsfield.
+
+Genbu breakwater collapse (genbu-sink-068.mp4)
+Original FERROBLOOM footage generated with Higgsfield Kling 4.5 Preview. The game uses frames 54 through 143 of the six-second master.
+
+Heavy chassis main guns and machine gun fallback
+“Single C1 smg shot” by ElevenLabs (elevenlabs.io).
+Unmodified MP3 downloaded from the public sound effects library.
+https://elevenlabs.io/sound-effects/automatic-guns
+
+Burst pod, rocket salvo, railgun and palm gun (side-gun-01.wav, rocket-salvo-01.wav, railgun-01.wav, palm-gun-01.wav)
+Pod mortar, salvo warning and blade hit (pod-mortar-01.wav, salvo-warning-02.wav, blade-hit-02.wav)
+Generated for FERROBLOOM with ElevenLabs Sound Effects v3 and processed locally.
+
+Solar cannon G2 (solar-cannon-g2.wav, solar-hit-g2.wav)
+Original FERROBLOOM pitch sweeps mixed with studio Foley and previously generated ElevenLabs weapon samples.
+
+Chain lightning I4 (chain-lightning-i4.wav)
+Zap.ogg by egomassive, from Jacobs Ladder from Side by Parabolix. Trimmed, filtered and faded for FERROBLOOM.
+https://freesound.org/people/egomassive/sounds/536741/
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Missile and warning salvo detonations (rocket-impact-03.wav, salvo-impact-03.wav)
+FERROBLOOM mixes of studio Foley, weapon and wind recordings, including previously generated weapon effects.
+
+Weapon contacts (side-gun-hit-01.wav, railgun-hit-01.wav, palm-hit-01.wav, laser-hit-01.wav,
+ice-blades-hit-01.wav, mortar-hit-01.wav)
+FERROBLOOM sound design using studio recordings, combat Foley, processed weapon and ice samples.
+
+Threat detected (threat-radar-01.wav)
+Original FERROBLOOM synthesized radar warning.
+
+Azure Dragon core beam (dragon-core-breath.mp3)
+Generated for FERROBLOOM with Mirelo Text to Audio through Higgsfield.
+
+Ice Blades follow-up strike (ice-blades-01.wav)
+Generated for FERROBLOOM with ElevenLabs Sound Effects v3 and processed locally.
+
+Azure Dragon boss wind and thunder (qinglong-pass-03.wav, qinglong-entry-01.wav, qinglong-rush-02.wav, qinglong-fire-02.wav, qinglong-coil-02.wav)
+Original FERROBLOOM sound design using the studio wind, steam and harbour recordings, Mirelo sounds through Higgsfield and an ElevenLabs SFX v3 thunder layer.
+Entrance and flyby roars include edited and layered recordings from Freesound (CC0 1.0).
+  Breviceps, Dragon: Several roars, growls and snarls
+  https://freesound.org/people/Breviceps/sounds/479380/
+  999999990, Dino Hiss Dragon Roar
+  https://freesound.org/people/999999990/sounds/320345/
+
+Combat Foley recordings (CC0 1.0)
+Brian MacIntosh (BMacZero), Mechanical Sounds and Metal Impact Sounds
+  https://opengameart.org/content/mechanical-sounds
+  https://opengameart.org/content/metal-impact-sounds
+Thimras, Metal footsteps on concrete (metal_steps_48k24b.7z)
+  https://opengameart.org/content/metal-footsteps-on-concrete
+bart, Chain winch sounds (winch.zip) and Steam release sounds (steam_hisses.zip)
+  https://opengameart.org/content/chain-winch-sounds
+  https://opengameart.org/content/steam-release-sounds
+  https://creativecommons.org/publicdomain/zero/1.0/
+barryshamir, short burst from a light machine gun (CC0 1.0)
+  https://freesound.org/people/barryshamir/sounds/834247/
+Selected takes are trimmed, filtered, retimed and layered in press-63.mp3 and weapon-forge-81.wav.
+Evolved weapon attacks in weapon-forge-81.wav combine these recordings with the C1, solar G2, palm, pod, railgun, mortar and blade sounds credited above.
+
+Iris locomotion and sword arm
+Walking and Running from RobotExpressive by Tomás Laulhé (Quaternius),
+converted by Don McCurdy. Idle_Loop, Walk_Loop, Jog_Fwd_Loop, Sprint_Loop,
+Sword_Idle and Sword_Attack from the Universal
+Animation Library by Quaternius. CC0 1.0. Selected motion curves retimed,
+mirrored, blended and retargeted to the B/00 rigid assembly for FERROBLOOM.
+https://github.com/mrdoob/three.js/tree/r180/examples/models/gltf/RobotExpressive
+https://quaternius.com/packs/universalanimationlibrary.html
+https://creativecommons.org/publicdomain/zero/1.0/
+
+
+Three.js
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+Barlow Condensed
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ThinItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraLight.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraLightItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Light.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-LightItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Regular.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Italic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Medium.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-MediumItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-SemiBold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-SemiBoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Bold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-BoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraBold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraBoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Black.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-BlackItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+IBM Plex Mono
+Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ThinItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLight.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Light.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-LightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Regular.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Italic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Medium.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-MediumItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Bold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-BoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+route-foley-01.wav uses the credited studio combat Foley, weapon contacts, blade, mortar, rail, rocket and core breath recordings. Recut and layered for the five primary weapons and fifteen evolutions.
+
+arsenal-foley-01.wav uses the credited CC0 combat Foley (BMacZero, Thimras, bart, barryshamir) and FERROBLOOM weapon recordings including Solar G2 and Chain Lightning I4. Recut, filtered, layered and mixed locally for weapon, turret, tail and takeover actions.
+
+drop-foley-01.wav uses the credited CC0 combat Foley, winch and steam release recordings, plus cuts from the FERROBLOOM rocket salvo and Qinglong flyby recordings. Edited and layered locally for pod doors, ignition, flight, coupling and manual weapon changes.
+
+Qinglong / battle score (qinglong-score-02-*.mp3, qinglong-score-03-clean.mp3)
+The clean guitar and bass arrangement was created locally for FERROBLOOM.
+Music composed and arranged for FERROBLOOM with Eleven Music, studio metal recordings and local instruments. The wordless choral arrangement uses the following transformed samples.
+Sonatina Symphonic Orchestra by Mattias Westlund and contributors. CC Sampling Plus 1.0. https://github.com/peastman/sso
+https://creativecommons.org/licenses/sampling+/1.0/
+
+Frost Mill / White Tiger (byakko-hunt-01.wav)
+Cut, pitch automation, granular friction, steel resonances and original mixes
+from the CC0 mechanical, metal, winch, steam and footstep recordings listed above
+(BMacZero, bart, Thimras) and the opening snarls from 999999990, Dino Hiss Dragon Roar
+https://freesound.org/people/999999990/sounds/320345/ (CC0 1.0).
+
+Frost Mill / Byakko – Ambush (byakko-score-01.mp3)
+Original FERROBLOOM instrumental from Eleven Music, arranged and mixed
+with local guitar, bass, breakbeats and CC0 mechanical accents listed above.

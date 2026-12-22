@@ -1,0 +1,256 @@
+<!doctype html>
+<html data-weapons lang="zh-Hant">
+  <head>
+    <meta name="ferrobloom-source" content="b9e5a56a21cd" />
+    <base href="./" />
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no"
+    />
+    <meta name="theme-color" content="#11141a" />
+    <meta name="application-version" content="0.80.9-arena" />
+    <title>FERROBLOOM — 武器試射場</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="鐵樹開花 FERROBLOOM" />
+    <meta property="og:description" content="機甲割草動作遊戲｜試玩版" />
+    <meta name="description" content="機甲割草動作遊戲｜試玩版" />
+    <meta name="twitter:description" content="機甲割草動作遊戲｜試玩版" />
+    <meta property="og:url" content="https://ferrobloom-foundry-07.forrest-ph-liao.chatgpt.site/" />
+    <meta property="og:image" content="https://ferrobloom-foundry-07.forrest-ph-liao.chatgpt.site/bloom.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1000" />
+    <meta property="og:image:height" content="526" />
+    <meta property="og:image:alt" content="鐵樹開花的機械花藍圖" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://ferrobloom-foundry-07.forrest-ph-liao.chatgpt.site/bloom.jpg" />
+    <link rel="license" href="assets/NOTICES.txt" />
+    <link rel="icon" href="data:," />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="FERROBLOOM" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="assets/manifest.json" />
+    <link rel="stylesheet" href="foundry-d51990ac80c0.css" />
+    <link rel="preload" as="image" href="assets/foundry.webp" />
+  </head>
+  <body data-view="home">
+    <div id="boot" role="status">
+      <section id="launch-brief" class="brief"></section>
+      <div class="loading-brand">FERROBLOOM</div>
+      <div class="loading-count"><span data-zh="載入機體" data-en="LOADING FRAMES">載入機體</span><b id="boot-count">0 / 2</b></div>
+      <button id="boot-retry" data-zh="重新載入" data-en="RETRY" hidden></button>
+    </div>
+    <svg style="position: absolute; width: 0; height: 0" aria-hidden="true">
+      <defs>
+        <path id="leaf" d="M0 -5 -7 -15 -6 -22 0 -31 6 -22 7 -15Z" />
+        <symbol id="flower" viewBox="-32 -32 64 64">
+          <g fill="currentColor">
+            <use href="#leaf" />
+            <use href="#leaf" transform="rotate(60)" />
+            <use href="#leaf" transform="rotate(120)" />
+            <use href="#leaf" transform="rotate(180)" />
+            <use href="#leaf" transform="rotate(240)" />
+            <use href="#leaf" transform="rotate(300)" />
+          </g>
+        </symbol>
+        <symbol id="go" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M1 3h6l7 9-7 9H1l7-9zm10 0h5l7 9-7 9h-5l7-9z" />
+        </symbol>
+        <symbol id="guide" viewBox="0 0 24 24">
+          <path d="M12 6 8 4H2v15h6l4 2 4-2h6V4h-6zm0 0v15M5 9h4m-4 4h4m6-4h4m-4 4h4" />
+        </symbol>
+        <symbol id="tune" viewBox="0 0 24 24">
+          <path d="M2 6h3m4 0h13M2 12h12m4 0h4M2 18h5m4 0h11" />
+          <circle cx="7" cy="6" r="2" />
+          <circle cx="16" cy="12" r="2" />
+          <circle cx="9" cy="18" r="2" />
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" /></symbol>
+        <symbol id="audio" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3zM15 8q4 4 0 8m3-11q7 7 0 14" />
+        </symbol>
+        <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6" /></symbol>
+        <symbol id="screen" viewBox="0 0 24 24"><path d="M3 10V4h6m6 0h6v6m0 4v6h-6m-6 0H3v-6" /></symbol>
+        <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 4v16m8-16v16" /></symbol>
+        <symbol id="dash" viewBox="0 0 32 32">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M1 5h7l8 11-8 11H1l8-11zm11 0h7l8 11-8 11h-7l8-11zM1 14h5v4H1z"
+          />
+        </symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M12 22S4 13 4 9a8 8 0 1 1 16 0c0 4-8 13-8 13" />
+          <circle cx="12" cy="9" r="3" />
+        </symbol>
+        <symbol id="bay-icon" viewBox="0 0 24 24">
+          <path d="M1 21V7l11-5 11 5v14h-4V9H5v12zM9 21v-4l3-2 3 2v4zM8 12h8" />
+        </symbol>
+        <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7" /></symbol>
+      </defs>
+    </svg>
+    <main id="game">
+      <canvas id="stage"></canvas><canvas id="surface"></canvas>
+      <section id="home">
+        <div class="key-art"><canvas id="cover-eye" aria-hidden="true"></canvas></div>
+        <canvas id="cinders"></canvas>
+        <div class="brand">
+          <svg><use href="#flower" /></svg><span>鐵樹開花</span>
+        </div>
+        <div class="launch">
+          <h1 aria-label="FERROBLOOM">
+            <svg viewBox="0 0 442 214" role="img" aria-label="FERROBLOOM">
+              <defs>
+                <path
+                  id="r"
+                  d="M0 0H66L79 13V49L66 62L81 100H50L37 66H29V100H0ZM29 22V44H47L50 41V25L47 22Z"
+                />
+                <path
+                  id="o"
+                  d="M15 0H66L81 15V85L66 100H15L0 85V15ZM33 23L29 27V73L33 77H48L52 73V27L48 23Z"
+                />
+              </defs>
+              <g transform="translate(26 3) skewX(-7)" fill-rule="evenodd">
+                <g fill="#f7f0da">
+                  <path d="M0 0H73V24H29V42H66V64H29V100H0Z" />
+                  <path transform="translate(78 0)" d="M0 0H74V23H29V39H68V60H29V77H74V100H0Z" />
+                  <use href="#r" x="158" />
+                  <use href="#r" x="244" />
+                  <use href="#o" x="330" />
+                </g>
+                <g transform="translate(0 106)" fill="#ff532e">
+                  <path
+                    d="M0 0H64L78 14V39L68 49L79 60V86L65 100H0ZM28 21V40H46L49 37V24L46 21ZM28 59V79H47L50 76V62L47 59Z"
+                  />
+                  <path transform="translate(85 0)" d="M0 0H29V76H62V100H0Z" />
+                  <use href="#o" x="152" />
+                  <use href="#o" x="239" />
+                  <path
+                    transform="translate(326 0)"
+                    d="M0 0H30L43 42L56 0H86V100H60V48L48 86H37L25 48V100H0Z"
+                  />
+                </g>
+              </g>
+            </svg>
+          </h1>
+          <nav id="menu">
+            <button id="start" class="primary">
+              <svg><use href="#go" /></svg><span data-zh="單人出擊" data-en="SOLO"></span><kbd>ENTER ↵</kbd>
+            </button>
+            <form action="duo.html">
+              <button id="coop" type="submit" class="item">
+                <svg viewBox="0 0 28 24" aria-hidden="true">
+                  <path d="M2 21v-4l5-3h6l5 3v4zM6 5l2-2h4l2 2v5l-2 2H8l-2-2zM17 4h4l2 2v4l-2 2h-4m1 2h3l5 3v4h-5" />
+                </svg>
+                <span data-zh="單機雙人" data-en="LOCAL CO-OP"></span>
+                <small data-zh="2P" data-en="2P"></small>
+              </button>
+            </form>
+            <button id="manual" class="item">
+              <svg><use href="#guide" /></svg><span data-zh="戰鬥手冊" data-en="FIELD MANUAL"></span>
+            </button>
+            <button id="settings" class="item">
+              <svg><use href="#tune" /></svg><span data-zh="系統設定" data-en="SETTINGS"></span>
+            </button>
+          </nav>
+        </div>
+        <div class="location">
+          <svg><use href="#pin" /></svg><span data-zh="第七鑄造場" data-en="FOUNDRY 07"></span><em></em
+          ><small data-zh="FOUNDRY 07" data-en="第七鑄造場"></small>
+        </div>
+      </section>
+      <div id="shade"></div>
+      <div id="hud" hidden>
+        <header class="hull">
+          <div id="unit">
+            <svg><use href="#flower" /></svg><strong>FB–07</strong><span id="hp"></span>
+          </div>
+          <div class="meter"><i id="hpbar"></i><span id="hp-loss" aria-hidden="true"></span></div>
+          <div id="level"><span></span><i><b id="xp-fill"></b></i><svg viewBox="0 0 32 22" aria-hidden="true"><path d="M8 18H4L1 4l7-1m16 15h4l3-14-7-1M10 2h12v18H10zM13 8l3-3 3 3m-6 5 3-3 3 3"/></svg></div>
+          <div id="rack"></div><div id="installed" hidden></div>
+          <div class="loadout">
+            <div id="form-name"></div>
+            <div id="core-gauge" hidden><i></i><span></span></div>
+          </div>
+        </header>
+        <div class="clock">
+          <strong id="time"></strong><span id="objective"></span>
+          <div id="timeline"><i></i></div>
+        </div>
+        <div id="warning-fly" hidden></div>
+        <div id="weapon-cell" hidden>
+          <div id="cell-icon"></div>
+          <div class="cell-content">
+            <div class="cell-tag"><span id="cell-label"></span><strong id="cell-rate"></strong></div>
+            <div class="cell-caption"><b id="cell-purpose"></b><span id="cell-count"></span></div>
+            <div class="cell-track" role="progressbar" aria-valuemin="0"><i id="cell-fill"></i></div>
+          </div>
+        </div>
+        <!-- shared-boss -->
+        <div id="boss" hidden>
+          <div id="boss-info">
+            <b id="boss-name"></b><span id="boss-pct"></span><span id="boss-state"></span>
+          </div>
+          <div class="meter"><i id="boss-wound"></i><i id="boss-hp"></i></div>
+          <div id="plate"><span id="plate-name"></span><div><i id="armour"></i></div><span id="plate-value"></span></div>
+        </div>
+        <!-- /shared-boss -->
+        <aside id="chain">
+          <small id="trial-flag" hidden></small>
+          <div id="points"></div>
+          <div id="combo"></div>
+        </aside>
+        <div id="stick"><i></i></div>
+        <div id="actions">
+          <button id="cycle-weapon" hidden type="button"><span></span><kbd>Q</kbd></button>
+          <button id="boost" class="ability">
+            <svg><use href="#dash" /></svg><span></span><kbd>SHIFT</kbd><i></i>
+          </button>
+          <button id="bloom" class="ability">
+            <svg><use href="#flower" /></svg><span></span><kbd>SPACE / LMB</kbd><i></i>
+          </button>
+        </div>
+      </div>
+      <div id="pad-guide" aria-hidden="true">
+        <span></span>
+      </div>
+      <div id="tools">
+        <button id="language"></button
+        ><button id="sound">
+          <svg><use href="#audio" /></svg>
+        </button>
+        <button id="full">
+          <svg><use href="#screen" /></svg>
+        </button>
+        <button id="pause-game" hidden>
+          <svg><use href="#pause" /></svg>
+        </button>
+      </div>
+      <div id="overlay" hidden>
+        <section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></section>
+      </div>
+      <div id="error" hidden></div>
+    </main>
+    <aside id="turn" aria-labelledby="turn-title">
+      <div class="brand"><svg aria-hidden="true"><use href="#flower" /></svg><span>鐵樹開花</span></div>
+      <div class="turn-message">
+        <svg class="turn-device" viewBox="0 0 124 92" aria-hidden="true">
+          <path class="turn-arrow" d="M13 52A49 49 0 0 1 54 4M42 1L54 4 46 14"/>
+          <g class="handset">
+            <rect x="25" y="29" width="74" height="41" rx="6"/>
+            <path d="M92 44V55"/>
+            <use href="#flower" x="49" y="37" width="25" height="25" stroke="none" />
+          </g>
+        </svg>
+        <h2 id="turn-title" data-zh="請將裝置轉為橫向" data-en="Rotate to landscape">請將裝置轉為橫向</h2>
+        <p id="turn-help" data-zh="若畫面沒有轉動，請解除螢幕旋轉鎖定。" data-en="If the screen stays upright, turn off rotation lock.">若畫面沒有轉動，請解除螢幕旋轉鎖定。</p>
+        <button id="turn-full" type="button" hidden>
+          <svg aria-hidden="true"><use href="#screen" /></svg><span data-zh="橫向全螢幕" data-en="Go fullscreen"></span>
+        </button>
+      </div>
+    </aside>
+    <script src="squad-shell-72a70a6ddc1a.js" defer></script>
+    <script src="trial-b9e5a56a21cd.js" defer></script>
+  </body>
+</html>

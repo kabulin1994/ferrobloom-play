@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090f18">
+  <title>青龍討伐令 ｜ 鐵樹開花 FERROBLOOM</title>
+  <meta name="description" content="第七鑄造場試玩邀請。第一次，躲開牠。第四次，換你狩獵。">
+  <meta property="og:title" content="你收到一封青龍討伐令 ｜ FERROBLOOM">
+  <meta property="og:description" content="第一次，躲開牠。第四次，換你狩獵。打完傳張戰績給我！">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ferrobloom-foundry-07.forrest-ph-liao.chatgpt.site/invite.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/core-dragon-01.webp" as="image">
+  <link rel="icon" href="data:,">
+  <style>
+    @font-face{font-family:Barlow;src:url(assets/barlow-condensed-latin-700-normal.woff2);font-weight:700}
+    @font-face{font-family:Plex;src:url(assets/ibm-plex-mono-latin-500-normal.woff2);font-weight:500}
+    *{box-sizing:border-box}
+    :root{background:#080e16;color:#fff1d5;--flame:#ff6336;--edge:clamp(22px,5vw,90px)}
+    body{margin:0;font-family:"PingFang TC","Microsoft JhengHei",sans-serif;font-weight:750}
+    main{isolation:isolate;position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:grid;
+      grid-template-rows:auto 1fr auto;padding:max(4.5vh,env(safe-area-inset-top)) max(var(--edge),env(safe-area-inset-right)) max(4.5vh,env(safe-area-inset-bottom)) max(var(--edge),env(safe-area-inset-left));
+      background:radial-gradient(ellipse at 25% 52%,#351917 0%,#10151e 51%,#080e16 80%)}
+    main::before{content:"";position:absolute;inset:0;z-index:-3;opacity:.4;background-size:54px 54px;
+      background-image:linear-gradient(90deg,#98adba10 1px,transparent 1px),linear-gradient(#98adba10 1px,transparent 1px)}
+    .art{position:absolute;z-index:-2;width:109vw;aspect-ratio:2;top:49%;left:-30vw;transform:translateY(-50%);
+      background:url(assets/core-dragon-01.webp) center/cover no-repeat;
+      mask-image:linear-gradient(90deg,#000 52%,transparent 79%),linear-gradient(transparent,#000 13% 88%,transparent);mask-composite:intersect}
+    .art::before{content:"";position:absolute;top:55%;left:52%;width:26%;height:.45%;transform:translate(-50%,-50%);
+      background:linear-gradient(90deg,transparent,#ff6a3290,#ff44247a,transparent);mix-blend-mode:screen;
+      animation:pulse 4s infinite ease-in-out}
+    .art::after{content:"";position:absolute;inset:45% 41% 35% 45%;
+      background:radial-gradient(ellipse,#ff762275,transparent 65%);mix-blend-mode:screen;animation:pulse 4s infinite ease-in-out}
+    @keyframes pulse{0%,100%{opacity:.08}45%{opacity:1}55%{opacity:.44}}
+    main::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,#080e16b0,transparent 21%,transparent 79%,#080e16e8)}
+    header,footer,.brand,.code,.eyebrow,a{display:flex;align-items:center}
+    header,footer{justify-content:space-between;gap:1em}
+    .brand{font:700 clamp(22px,2.8vw,52px)/1 Barlow,sans-serif;letter-spacing:.075em;gap:.44em}
+    .brand svg{width:1.08em;height:1.08em;fill:var(--flame)}
+    .code,footer{font:500 clamp(11px,1.09vw,19px)/1 Plex,monospace;letter-spacing:.1em;color:#c4c5c5}
+    .code{color:#ffa075;gap:.85em}
+    .code::before{content:"";width:.58em;height:.58em;border-radius:50%;background:var(--flame);box-shadow:0 0 .65em #ff6336}
+    article{align-self:center;margin:5vh 0 5vh auto;width:43%;position:relative}
+    .eyebrow{letter-spacing:.16em;color:#ffa57c;gap:.92em;font-size:clamp(13px,1.38vw,24px)}
+    .eyebrow::before,.stripes{content:"";width:2.4em;height:.92em;transform:skew(-28deg);background:repeating-linear-gradient(90deg,var(--flame) 0 .54em,transparent .54em .86em);margin-left:.2em}
+    h1{font-size:min(7.23vw,14vh);margin:.24em 0 .29em;font-weight:950;line-height:1.15;letter-spacing:.01em;white-space:nowrap;transform:skew(-6deg);text-shadow:0 5px 35px #0009}
+    .challenge{font-size:clamp(18px,2.1vw,42px);line-height:1.57;letter-spacing:.075em;margin:0;color:#e3e6ea}
+    .challenge strong{color:#ff9868}
+    a{margin-top:clamp(21px,4.9vh,62px);width:86%;min-height:48px;padding:.85em 1.18em;background:var(--flame);gap:1em;justify-content:space-between;
+      color:#0b101a;text-decoration:none;font-size:clamp(17px,1.86vw,34px);letter-spacing:.12em;font-weight:900;
+      clip-path:polygon(0 0,100% 0,100% calc(100% - .75em),calc(100% - .75em) 100%,0 100%);touch-action:manipulation}
+    a:hover,a:focus-visible{background:#ffb260;color:#030709;outline:0;box-shadow:inset 0 0 0 4px #fff1d5}
+    a:active{transform:translateY(2px)}
+    a svg{fill:currentColor;width:1.16em}
+    footer{gap:2.5vw}
+    footer::before{content:"";height:1px;background:#c1d5ea40;flex:1;order:1}
+    footer span{order:2;font:600 clamp(12px,1.18vw,21px)/1.6 "PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:.12em}
+    @media(max-aspect-ratio:11/10){
+      main{grid-template-rows:auto minmax(37vh,1fr) auto auto;padding-top:max(28px,env(safe-area-inset-top));padding-bottom:max(22px,env(safe-area-inset-bottom))}
+      .art{width:min(174vw,114svh);left:44%;top:31%;transform:translate(-50%,-50%);mask-image:linear-gradient(transparent,#000 20% 68%,transparent)}
+      article{grid-row:3;width:100%;margin:0 0 5vh;padding:0 3vw}
+      h1{font-size:min(14.5vw,9.2vh);margin:.18em 0 .21em}
+      .challenge{font-size:clamp(18px,4.2vw,32px);line-height:1.5}
+      a{width:100%;margin-top:3vh}
+      .code{font-size:11px}
+      footer{grid-row:4;font-size:10px;letter-spacing:.05em}
+    }
+    @media(max-height:490px) and (min-aspect-ratio:11/10){
+      article{margin-block:14px;width:45%}
+      .challenge{font-size:clamp(15px,4.6vh,21px);line-height:1.4}
+      h1{margin:.14em 0 .17em}
+      a{margin-top:4vh;min-height:44px;padding:.52em 1em}
+      .brand{font-size:21px}
+    }
+    @media(prefers-reduced-motion:reduce){.art::before,.art::after{animation:none;opacity:.2}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="art" aria-hidden="true"></div>
+  <header>
+    <div class="brand">
+      <svg viewBox="-32 -32 64 64" aria-hidden="true">
+        <path id="leaf" d="M0 -5 -7 -15 -6 -22 0 -31 6 -22 7 -15Z"/>
+        <use href="#leaf" transform="rotate(60)"/><use href="#leaf" transform="rotate(120)"/>
+        <use href="#leaf" transform="rotate(180)"/><use href="#leaf" transform="rotate(240)"/><use href="#leaf" transform="rotate(300)"/>
+      </svg>FERROBLOOM
+    </div>
+    <div class="code">PLAYTEST &nbsp;/&nbsp; 01</div>
+  </header>
+  <article>
+    <div class="eyebrow">第七鑄造場　試玩邀請</div>
+    <h1>青龍討伐令</h1>
+    <p class="challenge">第一次，躲開牠。<br>第四次，<strong>換你狩獵。</strong></p>
+    <a href="./?v=0809#invite-dragon">接受挑戰
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 3h6l7 9-7 9H1l7-9zm10 0h5l7 9-7 9h-5l7-9z"/></svg>
+    </a>
+  </article>
+  <footer>FOUNDRY 07<span>打完，傳張戰績給我。</span></footer>
+</main>
+<script>
+  // Start with a fresh press so opening a shared invitation never auto-launches the game.
+  const link = document.querySelector('a');
+  window.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.repeat && document.activeElement === document.body) link.click();
+  });
+  let armed = false;
+  function readPad() {
+    if (!document.hidden && navigator.getGamepads) {
+      const held = Array.from(navigator.getGamepads()).some(p => p?.buttons[0]?.pressed);
+      if (held && armed) { link.click(); return; }
+      armed = !held;
+    }
+    requestAnimationFrame(readPad);
+  }
+  window.addEventListener('gamepadconnected', () => { armed = false; });
+  readPad();
+</script>
+</body>
+</html>

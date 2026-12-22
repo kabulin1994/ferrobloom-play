@@ -1,0 +1,10 @@
+{
+  "name": "FERROBLOOM 鐵樹開花",
+  "short_name": "FERROBLOOM",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0a0e15",
+  "theme_color": "#11141a"
+}
