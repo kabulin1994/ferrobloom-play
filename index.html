@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="d49a23da4a45" />
+    <meta name="ferrobloom-source" content="7edd7735b713" />
     <script>addEventListener('hashchange', () => {
       if (location.hash === '#weapons') location.replace('weapons.html' + location.search);
     });</script>
@@ -12,37 +12,37 @@
     />
     <meta name="theme-color" content="#11141a" />
     <meta name="application-version" content="0.80.9-arena" />
-    <title>FERROBLOOM — 四聖獸試玩版</title>
+    <title>草薙機甲 FERROBLOOM — 四聖獸試玩版</title>
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="鐵樹開花 FERROBLOOM" />
+    <meta property="og:title" content="草薙機甲 FERROBLOOM" />
     <meta property="og:description" content="機甲割草動作遊戲｜試玩版" />
     <meta name="description" content="機甲割草動作遊戲｜試玩版" />
     <meta name="twitter:description" content="機甲割草動作遊戲｜試玩版" />
-    <meta property="og:url" content="https://ferrobloom-foundry-07.forrest-ph-liao.chatgpt.site/" />
-    <meta property="og:image" content="https://ferrobloom-foundry-07.forrest-ph-liao.chatgpt.site/bloom.jpg" />
+    <meta property="og:url" content="https://ferrobloom.pages.dev/" />
+    <meta property="og:image" content="https://ferrobloom.pages.dev/share-kusanagi.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1000" />
     <meta property="og:image:height" content="526" />
-    <meta property="og:image:alt" content="鐵樹開花的機械花藍圖" />
+    <meta property="og:image:alt" content="草薙機甲標題畫面" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://ferrobloom-foundry-07.forrest-ph-liao.chatgpt.site/bloom.jpg" />
+    <meta name="twitter:image" content="https://ferrobloom.pages.dev/share-kusanagi.jpg" />
     <link rel="license" href="assets/NOTICES.txt" />
     <link rel="icon" href="data:," />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="FERROBLOOM" />
+    <meta name="apple-mobile-web-app-title" content="草薙機甲" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="manifest" href="assets/manifest.json" />
-    <link rel="stylesheet" href="foundry-811c07636bf4.css" />
+    <link rel="stylesheet" href="foundry-585f100a75a0.css" />
     <link rel="preload" as="image" href="assets/foundry.webp" />
   </head>
   <body data-view="home">
     <div id="boot" role="status">
       <section id="launch-brief" class="brief"></section>
-      <div class="loading-brand">FERROBLOOM</div>
-      <div class="loading-count"><span data-zh="載入機體" data-en="LOADING FRAMES">載入機體</span><b id="boot-count">0 / 2</b></div>
-      <button id="boot-retry" data-zh="重新載入" data-en="RETRY" hidden></button>
+      <div class="loading-brand">草薙機甲</div>
+      <div class="loading-count"></div>
     </div>
+    <div id="entry-load" role="status" hidden><b>草薙機甲</b><span></span><i></i></div>
     <svg style="position: absolute; width: 0; height: 0" aria-hidden="true">
       <defs>
         <path id="leaf" d="M0 -5 -7 -15 -6 -22 0 -31 6 -22 7 -15Z" />
@@ -97,45 +97,8 @@
       <section id="home">
         <div class="key-art"><canvas id="cover-eye" aria-hidden="true"></canvas></div>
         <canvas id="cinders"></canvas>
-        <div class="brand">
-          <svg><use href="#flower" /></svg><span>鐵樹開花</span>
-        </div>
         <div class="launch">
-          <h1 aria-label="FERROBLOOM">
-            <svg viewBox="0 0 442 214" role="img" aria-label="FERROBLOOM">
-              <defs>
-                <path
-                  id="r"
-                  d="M0 0H66L79 13V49L66 62L81 100H50L37 66H29V100H0ZM29 22V44H47L50 41V25L47 22Z"
-                />
-                <path
-                  id="o"
-                  d="M15 0H66L81 15V85L66 100H15L0 85V15ZM33 23L29 27V73L33 77H48L52 73V27L48 23Z"
-                />
-              </defs>
-              <g transform="translate(26 3) skewX(-7)" fill-rule="evenodd">
-                <g fill="#f7f0da">
-                  <path d="M0 0H73V24H29V42H66V64H29V100H0Z" />
-                  <path transform="translate(78 0)" d="M0 0H74V23H29V39H68V60H29V77H74V100H0Z" />
-                  <use href="#r" x="158" />
-                  <use href="#r" x="244" />
-                  <use href="#o" x="330" />
-                </g>
-                <g transform="translate(0 106)" fill="#ff532e">
-                  <path
-                    d="M0 0H64L78 14V39L68 49L79 60V86L65 100H0ZM28 21V40H46L49 37V24L46 21ZM28 59V79H47L50 76V62L47 59Z"
-                  />
-                  <path transform="translate(85 0)" d="M0 0H29V76H62V100H0Z" />
-                  <use href="#o" x="152" />
-                  <use href="#o" x="239" />
-                  <path
-                    transform="translate(326 0)"
-                    d="M0 0H30L43 42L56 0H86V100H60V48L48 86H37L25 48V100H0Z"
-                  />
-                </g>
-              </g>
-            </svg>
-          </h1>
+          <h1><img src="assets/title-kusanagi-01.webp" width="1280" height="524" alt="草薙機甲 FERROBLOOM" draggable="false" fetchpriority="high" /></h1>
           <nav id="menu">
             <button id="start" class="primary">
               <svg><use href="#go" /></svg><span data-zh="單人出擊" data-en="SOLO"></span><kbd>ENTER ↵</kbd>
@@ -235,7 +198,7 @@
       <div id="error" hidden></div>
     </main>
     <aside id="turn" aria-labelledby="turn-title">
-      <div class="brand"><svg aria-hidden="true"><use href="#flower" /></svg><span>鐵樹開花</span></div>
+      <div class="brand"><svg aria-hidden="true"><use href="#flower" /></svg><span>草薙機甲</span></div>
       <div class="turn-message">
         <svg class="turn-device" viewBox="0 0 124 92" aria-hidden="true">
           <path class="turn-arrow" d="M13 52A49 49 0 0 1 54 4M42 1L54 4 46 14"/>
@@ -253,6 +216,6 @@
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="ferrobloom-d49a23da4a45.js" defer></script>
+    <script src="ferrobloom-7edd7735b713.js" defer></script>
   </body>
 </html>
