@@ -1,0 +1,260 @@
+<!doctype html>
+<html data-duel lang="zh-Hant">
+  <head>
+    <meta name="ferrobloom-source" content="8d5c9452b205" />
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no"
+    />
+    <meta name="theme-color" content="#11141a" />
+    <meta name="application-version" content="0.80.9-arena" />
+    <title>草薙機甲 — 白虎單挑試玩</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="草薙機甲 FERROBLOOM" />
+    <meta property="og:description" content="機甲割草動作遊戲。清光怪潮、換武器升級、打倒四隻神獸，瀏覽器直接玩。" />
+    <meta name="description" content="機甲割草動作遊戲。清光怪潮、換武器升級、打倒四隻神獸，瀏覽器直接玩。" />
+    <meta name="twitter:description" content="機甲割草動作遊戲。清光怪潮、換武器升級、打倒四隻神獸，瀏覽器直接玩。" />
+    <meta property="og:url" content="https://ferrobloom.pages.dev/" />
+    <meta property="og:image" content="https://ferrobloom.pages.dev/share-kusanagi.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1000" />
+    <meta property="og:image:height" content="526" />
+    <meta property="og:image:alt" content="草薙機甲標題畫面" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://ferrobloom.pages.dev/share-kusanagi.jpg" />
+    <link rel="license" href="assets/NOTICES.txt" />
+    <link rel="icon" type="image/png" href="assets/icon-kusanagi-02-64.png" />
+    <link rel="apple-touch-icon" href="assets/icon-kusanagi-02-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="草薙機甲" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="assets/manifest-02.json" />
+    <link rel="stylesheet" href="foundry-585f100a75a0.css" />
+    <link rel="preload" as="image" href="assets/foundry.webp" />
+  <style>html[data-duel] #hud > :not(#duel-hud):not(#actions):not(#stick){display:none!important}
+html[data-duel] #cycle-weapon{display:none!important}
+#duel-hud{position:absolute;inset:0;pointer-events:none;font-family:"PingFang TC","Noto Sans TC",sans-serif;color:#f4ecdf}
+#duel-hud b{font-size:clamp(13px,2.3vh,19px);font-weight:800;letter-spacing:.18em;text-shadow:0 1px 0 #231c2b,0 0 6px #231c2b}
+#duel-hud .bar{position:relative;height:clamp(7px,1.35vh,12px);background:#231c2bdd;border:1px solid #231c2b;overflow:hidden;transform:skewX(-24deg)}
+#duel-hud .bar i,#duel-hud .bar u{position:absolute;inset:0;transform-origin:0 50%}
+#duel-hud .foe{position:absolute;left:50%;top:max(14px,env(safe-area-inset-top));width:min(46vw,620px);margin-left:calc(min(46vw,620px)/-2);opacity:0;transition:opacity .4s}
+#duel-hud .foe.on{opacity:1}
+#duel-hud .foe .bar{margin-top:6px}
+#duel-hud .foe .bar i{background:#d9985c;transform-origin:50% 50%}
+#duel-hud .foe.hot .bar i{background:#ee7a3c}
+#duel-hud .foe.down .bar i{background:#c4e24a}
+#duel-hud .lives{float:right;margin-top:3px}
+#duel-hud .lives i{display:inline-block;width:clamp(16px,2.6vh,24px);height:clamp(9px,1.4vh,13px);margin-left:6px;background:#e9e2d6;border:1px solid #231c2b;transform:skewX(-24deg);transition:.3s}
+#duel-hud .lives i.gone{background:#231c2b88}
+#duel-hud .me{position:absolute;left:max(24px,env(safe-area-inset-left));top:max(14px,env(safe-area-inset-top));width:min(21vw,270px)}
+#duel-hud .me .bar{margin-top:6px}
+#duel-hud .me .bar i{background:#c4e24a}
+#duel-hud .me .bar u{background:#ee7a3c}
+#duel-hud .me.low .bar i{background:#ee7a3c}
+#duel-hud .tip{position:absolute;left:50%;bottom:9vh;transform:translateX(-50%);margin:0;padding:.45em 1.1em;background:#231c2bcc;font-size:clamp(14px,2.5vh,20px);font-weight:700;letter-spacing:.06em;white-space:nowrap}
+#duel-hud .tip:empty{display:none}
+html[data-duel] #actions{display:block!important;position:absolute;right:max(22px,env(safe-area-inset-right));bottom:22px;width:auto;height:auto;left:auto;top:auto}
+html[data-duel] #actions button{position:absolute;right:0;bottom:0;margin:0;padding:0;display:grid;place-content:center;justify-items:center;border-radius:50%;background:#231c2bcc;border:2px solid #f4ecdf;color:#f4ecdf;clip-path:none;box-shadow:none;transform:none;min-width:0;min-height:0;touch-action:none}
+html[data-duel] #actions button b{font:900 1em/1 "PingFang TC","Noto Sans TC",sans-serif}
+html[data-duel] #actions button kbd{position:static;font-size:11px;opacity:.75;margin-top:5px;border:0;background:none;color:inherit}
+html[data-duel] #bloom{width:96px!important;height:96px!important;font-size:38px;border-color:#c4e24a!important}
+html[data-duel] #boost{width:72px!important;height:72px!important;font-size:26px;right:108px!important}
+html[data-duel] #boost i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(#231c2bcc calc(var(--left,0)*1turn),transparent 0)}
+html[data-duel] #actions button:active{background:#c4e24a;color:#231c2b}
+.duel-card{max-width:560px;text-align:center}
+.duel-card .rule{font-size:clamp(17px,3vh,23px);font-weight:700;line-height:1.7;margin:.3em 0 .8em}
+.duel-card .keys{display:flex;gap:14px;justify-content:center;margin:0 0 1.2em;font-size:clamp(13px,2.1vh,16px)}
+.duel-card .keys span{padding:.5em .9em;border:1px solid currentColor}
+.duel-card .keys b{font-size:1.25em;margin-right:.4em}
+@media (max-height:430px){#duel-hud .tip{bottom:14px}html[data-duel] #bloom{width:88px!important;height:88px!important}}
+
+html[data-duel-cut] #actions,html[data-duel-cut] #stick{opacity:0;transition:opacity .15s}
+</style></head>
+  <body data-view="home">
+    <div id="boot" role="status">
+      <section id="launch-brief" class="brief"></section>
+      <div class="loading-brand">草薙機甲</div>
+      <div class="loading-count"></div>
+    </div>
+    <div id="entry-load" role="status" hidden><b>草薙機甲</b><span></span><i></i></div>
+    <svg style="position: absolute; width: 0; height: 0" aria-hidden="true">
+      <defs>
+        <path id="leaf" d="M0 -5 -7 -15 -6 -22 0 -31 6 -22 7 -15Z" />
+        <symbol id="flower" viewBox="-32 -32 64 64">
+          <g fill="currentColor">
+            <use href="#leaf" />
+            <use href="#leaf" transform="rotate(60)" />
+            <use href="#leaf" transform="rotate(120)" />
+            <use href="#leaf" transform="rotate(180)" />
+            <use href="#leaf" transform="rotate(240)" />
+            <use href="#leaf" transform="rotate(300)" />
+          </g>
+        </symbol>
+        <symbol id="go" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M1 3h6l7 9-7 9H1l7-9zm10 0h5l7 9-7 9h-5l7-9z" />
+        </symbol>
+        <symbol id="guide" viewBox="0 0 24 24">
+          <path d="M12 6 8 4H2v15h6l4 2 4-2h6V4h-6zm0 0v15M5 9h4m-4 4h4m6-4h4m-4 4h4" />
+        </symbol>
+        <symbol id="tune" viewBox="0 0 24 24">
+          <path d="M2 6h3m4 0h13M2 12h12m4 0h4M2 18h5m4 0h11" />
+          <circle cx="7" cy="6" r="2" />
+          <circle cx="16" cy="12" r="2" />
+          <circle cx="9" cy="18" r="2" />
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" /></symbol>
+        <symbol id="audio" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3zM15 8q4 4 0 8m3-11q7 7 0 14" />
+        </symbol>
+        <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6" /></symbol>
+        <symbol id="screen" viewBox="0 0 24 24"><path d="M3 10V4h6m6 0h6v6m0 4v6h-6m-6 0H3v-6" /></symbol>
+        <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 4v16m8-16v16" /></symbol>
+        <symbol id="dash" viewBox="0 0 32 32">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M1 5h7l8 11-8 11H1l8-11zm11 0h7l8 11-8 11h-7l8-11zM1 14h5v4H1z"
+          />
+        </symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M12 22S4 13 4 9a8 8 0 1 1 16 0c0 4-8 13-8 13" />
+          <circle cx="12" cy="9" r="3" />
+        </symbol>
+        <symbol id="bay-icon" viewBox="0 0 24 24">
+          <path d="M1 21V7l11-5 11 5v14h-4V9H5v12zM9 21v-4l3-2 3 2v4zM8 12h8" />
+        </symbol>
+        <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7" /></symbol>
+      </defs>
+    </svg>
+    <main id="game">
+      <canvas id="stage"></canvas><canvas id="surface"></canvas>
+      <section id="home">
+        <div class="key-art"><canvas id="cover-eye" aria-hidden="true"></canvas></div>
+        <canvas id="cinders"></canvas>
+        <div class="launch">
+          <h1><img src="assets/title-kusanagi-01.webp" width="1280" height="524" alt="草薙機甲 FERROBLOOM" draggable="false" fetchpriority="high" /></h1>
+          <nav id="menu">
+            <button id="start" class="primary">
+              <svg><use href="#go" /></svg><span data-zh="單人出擊" data-en="SOLO"></span><kbd>ENTER ↵</kbd>
+            </button>
+            <form action="duo.html">
+              <button id="coop" type="submit" class="item">
+                <svg viewBox="0 0 28 24" aria-hidden="true">
+                  <path d="M2 21v-4l5-3h6l5 3v4zM6 5l2-2h4l2 2v5l-2 2H8l-2-2zM17 4h4l2 2v4l-2 2h-4m1 2h3l5 3v4h-5" />
+                </svg>
+                <span data-zh="單機雙人" data-en="LOCAL CO-OP"></span>
+                <small data-zh="2P" data-en="2P"></small>
+              </button>
+            </form>
+            <button id="gear" class="item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h10l2 2v10l-2 2H7l-2-2V7zM10 10h4v4h-4zM9 2v3m3-3v3m3-3v3M9 19v3m3-3v3m3-3v3" /></svg><span data-zh="晶片" data-en="CHIPS"></span><small></small>
+            </button>
+            <button id="manual" class="item">
+              <svg><use href="#guide" /></svg><span data-zh="戰鬥手冊" data-en="FIELD MANUAL"></span>
+            </button>
+            <button id="settings" class="item">
+              <svg><use href="#tune" /></svg><span data-zh="系統設定" data-en="SETTINGS"></span>
+            </button>
+          </nav>
+        </div>
+        <div class="location">
+          <svg><use href="#pin" /></svg><span data-zh="第七鑄造場" data-en="FOUNDRY 07"></span><em></em
+          ><small data-zh="FOUNDRY 07" data-en="第七鑄造場"></small>
+        </div>
+      </section>
+      <div id="shade"></div>
+      <div id="hud" hidden>
+        <header class="hull">
+          <div id="unit">
+            <svg><use href="#flower" /></svg><strong>FB–07</strong><span id="hp"></span>
+          </div>
+          <div class="meter"><i id="hpbar"></i><span id="hp-loss" aria-hidden="true"></span></div>
+          <div id="level"><span></span><i><b id="xp-fill"></b></i><svg viewBox="0 0 32 22" aria-hidden="true"><path d="M8 18H4L1 4l7-1m16 15h4l3-14-7-1M10 2h12v18H10zM13 8l3-3 3 3m-6 5 3-3 3 3"/></svg></div>
+          <div id="rack"></div><div id="installed" hidden></div>
+          <div class="loadout">
+            <div id="form-name"></div>
+            <div id="core-gauge" hidden><i></i><span></span></div>
+          </div>
+        </header>
+        <div class="clock">
+          <strong id="time"></strong><span id="objective"></span>
+          <div id="timeline"><i></i></div>
+        </div>
+        <div id="warning-fly" hidden></div>
+        <div id="weapon-cell" hidden>
+          <div id="cell-icon"></div>
+          <div class="cell-content">
+            <div class="cell-tag"><span id="cell-label"></span><strong id="cell-rate"></strong></div>
+            <div class="cell-caption"><b id="cell-purpose"></b><span id="cell-count"></span></div>
+            <div class="cell-track" role="progressbar" aria-valuemin="0"><i id="cell-fill"></i></div>
+          </div>
+        </div>
+        <!-- shared-boss -->
+        <div id="boss" hidden>
+          <div id="boss-info">
+            <b id="boss-name"></b><span id="boss-pct"></span><span id="boss-state"></span>
+          </div>
+          <div class="meter"><i id="boss-wound"></i><i id="boss-hp"></i></div>
+          <div id="plate"><span id="plate-name"></span><div><i id="armour"></i></div><span id="plate-value"></span></div>
+        </div>
+        <!-- /shared-boss -->
+        <aside id="chain">
+          <small id="trial-flag" hidden></small>
+          <div id="points"></div>
+          <div id="combo"></div>
+        </aside>
+        <div id="stick"><i></i></div>
+        <div id="actions">
+          <button id="cycle-weapon" hidden type="button"><span></span><kbd>Q</kbd></button>
+          <button id="boost" class="ability">
+            <svg><use href="#dash" /></svg><span></span><kbd>SHIFT</kbd><i></i>
+          </button>
+          <button id="bloom" class="ability">
+            <svg><use href="#flower" /></svg><span></span><small></small><kbd>SPACE</kbd><i></i>
+          </button>
+        </div>
+      </div>
+      <div id="pad-guide" aria-hidden="true">
+        <span></span>
+      </div>
+      <div id="tools">
+        <button id="language"></button
+        ><button id="sound">
+          <svg><use href="#audio" /></svg>
+        </button>
+        <button id="full">
+          <svg><use href="#screen" /></svg>
+        </button>
+        <button id="pause-game" hidden>
+          <svg><use href="#pause" /></svg>
+        </button>
+      </div>
+      <div id="overlay" hidden>
+        <section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></section>
+      </div>
+      <div id="error" hidden></div>
+    </main>
+    <aside id="turn" aria-labelledby="turn-title">
+      <div class="brand"><svg aria-hidden="true"><use href="#flower" /></svg><span>草薙機甲</span></div>
+      <div class="turn-message">
+        <svg class="turn-device" viewBox="0 0 124 92" aria-hidden="true">
+          <path class="turn-arrow" d="M13 52A49 49 0 0 1 54 4M42 1L54 4 46 14"/>
+          <g class="handset">
+            <rect x="25" y="29" width="74" height="41" rx="6"/>
+            <path d="M92 44V55"/>
+            <use href="#flower" x="49" y="37" width="25" height="25" stroke="none" />
+          </g>
+        </svg>
+        <h2 id="turn-title" data-zh="請將裝置轉為橫向" data-en="Rotate to landscape">請將裝置轉為橫向</h2>
+        <p id="turn-help" data-zh="若畫面沒有轉動，請解除螢幕旋轉鎖定。" data-en="If the screen stays upright, turn off rotation lock.">若畫面沒有轉動，請解除螢幕旋轉鎖定。</p>
+        <button id="turn-full" type="button" hidden>
+          <svg aria-hidden="true"><use href="#screen" /></svg><span data-zh="橫向全螢幕" data-en="Go fullscreen"></span>
+        </button>
+      </div>
+    </aside>
+    <script src="squad-shell-72a70a6ddc1a.js" defer></script>
+    <script src="duel-8d5c9452b205.js" defer></script>
+  </body>
+</html>
