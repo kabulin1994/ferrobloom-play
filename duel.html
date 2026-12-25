@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-duel lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="48e7c9741d51" />
+    <meta name="ferrobloom-source" content="c4fc78873e17" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -85,6 +85,22 @@ html[data-duel-cut] #actions,html[data-duel-cut] #stick{opacity:0;transition:opa
 @media (max-height: 480px) {
   #duel-go { position: sticky; bottom: -17px; z-index: 2; }
 }
+
+/* The end keeps its last picture. The words stand on a band under it, nothing is laid over the fight. */
+#overlay:has(.duel-card.end){background:none;backdrop-filter:none;-webkit-backdrop-filter:none;display:flex;align-items:flex-end;justify-content:center;padding:0;overflow:hidden}
+#overlay:has(.duel-card.end)[hidden]{display:none}
+#panel:has(.duel-card.end){position:absolute;inset:auto 0 0 0;transform:none;width:auto;height:auto;min-height:0;box-sizing:border-box;max-width:none;max-height:100%;margin:0;padding:clamp(14px,2.6vh,26px) max(5vw,env(safe-area-inset-right)) max(clamp(14px,2.8vh,28px),env(safe-area-inset-bottom)) max(5vw,env(safe-area-inset-left));display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:5vw;align-items:center;background:#231c2bf2;border:0;border-top:2px solid #c4e24a;clip-path:none;box-shadow:none;animation:duel-end .42s cubic-bezier(.2,.8,.3,1)}
+#panel:has(.duel-card.end) .eyebrow{grid-area:1/1;margin:0;align-self:end}
+#panel:has(.duel-card.end) h2{grid-area:2/1;margin:0;font-size:clamp(26px,5.6vh,52px);line-height:1.15;letter-spacing:.12em;white-space:nowrap;align-self:start}
+#panel:has(.duel-card.end) .duel-card{grid-area:1/2/3/3;max-width:none;display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,2.4vw,34px);text-align:left;margin:0}
+.duel-card.end .arena-stats{margin:0 auto 0 0;border:0;padding:0;display:flex;gap:clamp(16px,2.6vw,40px)}
+.duel-card.end .primary{flex:0 0 auto;position:static!important;margin:0!important;align-self:center;width:clamp(200px,21vw,300px)!important;margin:0}
+.duel-card.end .arena-stats span{white-space:nowrap}
+.duel-card.end .other{margin:0;white-space:nowrap}
+@keyframes duel-end{from{transform:translateY(100%)}}
+@media (max-width:760px){#panel:has(.duel-card.end){display:block;text-align:center}#panel:has(.duel-card.end) .duel-card{flex-wrap:wrap;justify-content:center;margin-top:10px}.duel-card.end .arena-stats{margin:0;width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){#panel:has(.duel-card.end){animation:none}}
+html[data-duel-cut] #duel-hud{opacity:0;transition:opacity .25s}
 </style></head>
   <body data-view="home">
     <div id="boot" role="status">
@@ -269,6 +285,6 @@ html[data-duel-cut] #actions,html[data-duel-cut] #stick{opacity:0;transition:opa
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="duel-48e7c9741d51.js" defer></script>
+    <script src="duel-c4fc78873e17.js" defer></script>
   </body>
 </html>
