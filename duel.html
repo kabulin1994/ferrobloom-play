@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-duel lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="9f24fd35240c" />
+    <meta name="ferrobloom-source" content="6d1df15fbc00" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -49,6 +49,8 @@ html[data-duel] #cycle-weapon{display:none!important}
 #duel-hud .lives i{display:inline-block;width:clamp(16px,2.6vh,24px);height:clamp(9px,1.4vh,13px);margin-left:6px;background:#e9e2d6;border:1px solid #231c2b;transform:skewX(-24deg);transition:.3s}
 #duel-hud .lives i.gone{background:#231c2b88}
 #duel-hud .me{position:absolute;left:max(24px,env(safe-area-inset-left));top:max(14px,env(safe-area-inset-top));width:min(21vw,270px)}
+#duel-hud .me{transition:opacity .4s}
+#duel-hud .me.away{opacity:0}
 #duel-hud .me .bar{margin-top:6px}
 #duel-hud .me .bar i{background:#c4e24a}
 #duel-hud .me .bar u{background:#ee7a3c}
@@ -285,6 +287,6 @@ html[data-duel-cut] #duel-hud{opacity:0;transition:opacity .25s}
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="duel-9f24fd35240c.js" defer></script>
+    <script src="duel-6d1df15fbc00.js" defer></script>
   </body>
 </html>
