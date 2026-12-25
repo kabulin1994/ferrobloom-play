@@ -80,6 +80,10 @@ html[data-duel-cut] #actions,html[data-duel-cut] #stick{opacity:0;transition:opa
 .duel-card .foes button:focus-visible,.duel-card .other:focus-visible{outline:2px solid #ffc88a;outline-offset:2px}
 .duel-card .other{min-height:44px;margin-top:.5em;padding:.4em 1em;border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:4px;font-size:clamp(14px,2.2vh,17px);cursor:pointer}
 #duel-hud .lives i[hidden]{display:none}
+/* A phone on its side is too low for the whole card: the button stays in reach. */
+@media (max-height: 480px) {
+  #duel-go { position: sticky; bottom: -17px; z-index: 2; }
+}
 </style></head>
   <body data-view="home">
     <div id="boot" role="status">
