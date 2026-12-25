@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-duel lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="9db5a4d2866c" />
+    <meta name="ferrobloom-source" content="05336f3ebcbb" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -41,19 +41,20 @@ html[data-duel] #cycle-weapon{display:none!important}
 #duel-hud .bar i,#duel-hud .bar u{position:absolute;inset:0;transform-origin:0 50%}
 #duel-hud .foe{position:absolute;left:50%;top:max(14px,env(safe-area-inset-top));width:min(46vw,620px);margin-left:calc(min(46vw,620px)/-2);opacity:0;transition:opacity .4s}
 #duel-hud .foe.on{opacity:1}
-#duel-hud .foe .bar{margin-top:6px}
-#duel-hud .foe .bar i{background:#d9985c;transform-origin:50% 50%}
-#duel-hud .foe.hot .bar i{background:#ee7a3c}
-#duel-hud .foe.down .bar i{background:#c4e24a}
-#duel-hud .lives{float:right;margin-top:3px}
-#duel-hud .lives i{display:inline-block;width:clamp(16px,2.6vh,24px);height:clamp(9px,1.4vh,13px);margin-left:6px;background:#e9e2d6;border:1px solid #231c2b;transform:skewX(-24deg);transition:.3s}
-#duel-hud .lives i.gone{background:#231c2b88}
-#duel-hud .me{position:absolute;left:max(24px,env(safe-area-inset-left));top:max(14px,env(safe-area-inset-top));width:min(21vw,270px)}
+#duel-hud .foe .pieces{display:flex;gap:5px;margin-top:6px}
+#duel-hud .foe .bar{flex:1;height:clamp(10px,2vh,18px)}
+#duel-hud .foe .bar i{background:#c0432f}
+#duel-hud .bar u{background:#f4ecdf}
+/* On its knees: this piece is spent and waits for the last cut. */
+#duel-hud .foe .bar.open{border-color:#f4ecdf;animation:duel-open .5s steps(2,jump-none) infinite alternate}
+@keyframes duel-open{from{background:#231c2bdd}to{background:#f4ecdf99}}
+#duel-hud .me{position:absolute;left:max(24px,env(safe-area-inset-left));bottom:max(22px,env(safe-area-inset-bottom));width:min(26vw,340px)}
+html[data-touch] #duel-hud .me{bottom:auto;top:max(14px,env(safe-area-inset-top));width:min(21vw,270px)}
+#duel-hud .me .bar{height:clamp(9px,1.7vh,15px)}
 #duel-hud .me{transition:opacity .4s}
 #duel-hud .me.away{opacity:0}
 #duel-hud .me .bar{margin-top:6px}
 #duel-hud .me .bar i{background:#c4e24a}
-#duel-hud .me .bar u{background:#ee7a3c}
 #duel-hud .me.low .bar i{background:#ee7a3c}
 #duel-hud .tip{position:absolute;left:50%;bottom:9vh;transform:translateX(-50%);margin:0;padding:.45em 1.1em;background:#231c2bcc;font-size:clamp(14px,2.5vh,20px);font-weight:700;letter-spacing:.06em;white-space:nowrap}
 #duel-hud .tip:empty{display:none}
@@ -82,7 +83,7 @@ html[data-duel-cut] #actions,html[data-duel-cut] #stick{opacity:0;transition:opa
 .duel-card .foes button[aria-checked=true]{background:#cfd0dc;color:#231c2b;border-color:#cfd0dc}
 .duel-card .foes button:focus-visible,.duel-card .other:focus-visible{outline:2px solid #ffc88a;outline-offset:2px}
 .duel-card .other{min-height:44px;margin-top:.5em;padding:.4em 1em;border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:4px;font-size:clamp(14px,2.2vh,17px);cursor:pointer}
-#duel-hud .lives i[hidden]{display:none}
+#duel-hud .bar[hidden]{display:none}
 /* A phone on its side is too low for the whole card: the button stays in reach. */
 @media (max-height: 480px) {
   #duel-go { position: sticky; bottom: -17px; z-index: 2; }
@@ -287,6 +288,6 @@ html[data-duel-cut] #duel-hud{opacity:0;transition:opacity .25s}
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="duel-9db5a4d2866c.js" defer></script>
+    <script src="duel-05336f3ebcbb.js" defer></script>
   </body>
 </html>
