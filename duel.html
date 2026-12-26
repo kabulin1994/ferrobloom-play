@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-duel lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="64446fdb9181" />
+    <meta name="ferrobloom-source" content="d5b0196dc644" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -65,11 +65,13 @@ html[data-duel] #actions button b{font:900 1em/1 "PingFang TC","Noto Sans TC",sa
 html[data-duel] #actions button kbd{position:static;font-size:11px;opacity:.75;margin-top:5px;border:0;background:none;color:inherit}
 html[data-duel] #bloom{width:96px!important;height:96px!important;font-size:38px;border-color:#c4e24a!important}
 html[data-duel] #boost{width:72px!important;height:72px!important;font-size:26px;right:108px!important}
+html[data-duel] #strip{width:72px!important;height:72px!important;font-size:26px;right:22px!important;bottom:108px!important;border-color:#ffc88a!important}
 html[data-duel] #boost i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(#231c2bcc calc(var(--left,0)*1turn),transparent 0)}
 html[data-duel] #actions button:active{background:#c4e24a;color:#231c2b}
 .duel-card{max-width:560px;text-align:center}
 .duel-card .rule{font-size:clamp(17px,3vh,23px);font-weight:700;line-height:1.7;margin:.3em 0 .8em}
 .duel-card .keys{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:.6em 0 1.4em}
+.duel-card .keys:has(span:nth-child(3)){grid-template-columns:1fr 1fr 1fr}
 .duel-card .keys span{display:flex;flex-direction:column;align-items:center;gap:.5em;padding:1.1em .8em;border:1px solid #f4ecdf66}
 .duel-card .keys b{font-size:clamp(34px,6.4vh,52px);line-height:1}
 .duel-card .keys kbd{font-family:inherit;font-weight:700;font-size:clamp(13px,2.1vh,16px);background:none;border:0;padding:0;color:#ffc88a}
@@ -78,7 +80,7 @@ html[data-duel] #actions button:active{background:#c4e24a;color:#231c2b}
 
 html[data-duel]:not([data-touch]) #actions{display:none!important}
 html[data-duel-cut] #actions,html[data-duel-cut] #stick{opacity:0;transition:opacity .15s}
-@media (pointer:coarse){html[data-duel] #boost kbd,html[data-duel] #bloom kbd{display:none!important}html[data-duel] body.gamepad :is(#boost,#bloom) kbd{display:block!important}.duel-card .keys kbd{display:none}}
+@media (pointer:coarse){html[data-duel] #boost kbd,html[data-duel] #bloom kbd,html[data-duel] #strip kbd{display:none!important}html[data-duel] body.gamepad :is(#boost,#bloom,#strip) kbd{display:block!important}.duel-card .keys kbd{display:none}}
 .duel-card .foes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 .9em}
 .duel-card .foes button{min-width:92px;min-height:44px;padding:.4em 1em;border:1px solid #cfd0dc66;background:none;color:inherit;font:700 clamp(14px,2.3vh,18px)/1.2 "PingFang TC","Noto Sans TC",sans-serif;cursor:pointer}
 .duel-card .foes button[aria-checked=true]{background:#cfd0dc;color:#231c2b;border-color:#cfd0dc}
@@ -289,6 +291,6 @@ html[data-duel-cut] #duel-hud{opacity:0;transition:opacity .25s}
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="duel-64446fdb9181.js" defer></script>
+    <script src="duel-d5b0196dc644.js" defer></script>
   </body>
 </html>
