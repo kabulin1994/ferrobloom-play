@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-duel lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="314e3cede725" />
+    <meta name="ferrobloom-source" content="a4c35c943ee5" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -83,6 +83,9 @@ html[data-duel] #strip.big{animation:key-beat .7s cubic-bezier(.3,0,.4,1) infini
 @keyframes key-beat{0%,100%{transform:none}30%{transform:scale(1.16)}}
 html[data-duel] #strip.full{color:#ffc88a!important;border-color:#ffc88a!important}
 html[data-duel] #strip:not(.full) .throw,html[data-duel] #strip.full .take{display:none!important}
+html[data-duel] #bloom:not([data-does=shoot]) .shoot,html[data-duel] #bloom:not([data-does=throw]) .throw,html[data-duel] #bloom:is([data-does=shoot],[data-does=throw]) .cut{display:none!important}
+html[data-duel] #strip:not([data-does=shoot]) .shoot,html[data-duel] #strip[data-does=shoot] :is(.throw,.take){display:none!important}
+html[data-duel] #bloom[data-does=shoot]{color:#231c2b!important;background:#c4e24a!important}
 @media (prefers-reduced-motion:reduce){html[data-duel] #strip.big{animation:none}}
 html[data-duel] #boost i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(#231c2bcc calc(var(--left,0)*1turn),transparent 0)}
 html[data-duel] #actions button:active{background:#c4e24a;color:#231c2b}
@@ -317,6 +320,6 @@ html[data-duel-scene] #actions,html[data-duel-scene] #stick,html[data-duel-scene
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="duel-314e3cede725.js" defer></script>
+    <script src="duel-a4c35c943ee5.js" defer></script>
   </body>
 </html>
