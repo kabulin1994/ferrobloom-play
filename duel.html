@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-duel lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="5c4293e45941" />
+    <meta name="ferrobloom-source" content="7a6ed530edc9" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -65,7 +65,8 @@ html[data-duel] #actions button b{font:900 1em/1 "PingFang TC","Noto Sans TC",sa
 html[data-duel] #actions button kbd{position:static;font-size:11px;opacity:.75;margin-top:5px;border:0;background:none;color:inherit}
 html[data-duel] #bloom{width:96px!important;height:96px!important;font-size:38px;border-color:#c4e24a!important}
 html[data-duel] #boost{width:72px!important;height:72px!important;font-size:26px;right:108px!important}
-html[data-duel] #strip{width:72px!important;height:72px!important;font-size:26px;right:22px!important;bottom:108px!important;border-color:#ffc88a!important}
+html[data-duel]:not([data-takes]) #strip{display:none!important}
+html[data-duel] #strip{pointer-events:auto;touch-action:none;width:72px!important;height:72px!important;font-size:26px;right:22px!important;bottom:108px!important;border-color:#ffc88a!important}
 html[data-duel] #boost i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(#231c2bcc calc(var(--left,0)*1turn),transparent 0)}
 html[data-duel] #actions button:active{background:#c4e24a;color:#231c2b}
 .duel-card{max-width:560px;text-align:center}
@@ -291,6 +292,6 @@ html[data-duel-cut] #duel-hud{opacity:0;transition:opacity .25s}
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="duel-5c4293e45941.js" defer></script>
+    <script src="duel-7a6ed530edc9.js" defer></script>
   </body>
 </html>
