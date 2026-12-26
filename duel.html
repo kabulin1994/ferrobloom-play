@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-duel lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="933ea87a2f5e" />
+    <meta name="ferrobloom-source" content="1921b5e0e76a" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -108,6 +108,12 @@ html[data-duel-cut] #actions,html[data-duel-cut] #stick{opacity:0;transition:opa
 @media (max-width:760px){#panel:has(.duel-card.end){display:block;text-align:center}#panel:has(.duel-card.end) .duel-card{flex-wrap:wrap;justify-content:center;margin-top:10px}.duel-card.end .arena-stats{margin:0;width:100%;justify-content:center}}
 @media (prefers-reduced-motion:reduce){#panel:has(.duel-card.end){animation:none}}
 html[data-duel-cut] #duel-hud{opacity:0;transition:opacity .25s}
+/* A scene and not a fight: two dark bars, and nothing to press. */
+html[data-duel] #hud::before,html[data-duel] #hud::after{content:"";position:fixed;left:0;right:0;height:12vh;background:#120e18;pointer-events:none;transition:transform .55s cubic-bezier(.3,0,.2,1)}
+html[data-duel] #hud::before{top:0;transform:translateY(-101%)}
+html[data-duel] #hud::after{bottom:0;transform:translateY(101%)}
+html[data-duel-scene] #hud::before,html[data-duel-scene] #hud::after{transform:none}
+html[data-duel-scene] #actions,html[data-duel-scene] #stick,html[data-duel-scene] #duel-hud{opacity:0;transition:opacity .2s}
 </style></head>
   <body data-view="home">
     <div id="boot" role="status">
@@ -292,6 +298,6 @@ html[data-duel-cut] #duel-hud{opacity:0;transition:opacity .25s}
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="duel-933ea87a2f5e.js" defer></script>
+    <script src="duel-1921b5e0e76a.js" defer></script>
   </body>
 </html>
