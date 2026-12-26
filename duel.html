@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-duel lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="782b541e98db" />
+    <meta name="ferrobloom-source" content="314e3cede725" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -63,10 +63,26 @@ html[data-duel] #actions{display:block!important;position:absolute;right:max(22p
 html[data-duel] #actions button{position:absolute;right:0;bottom:0;margin:0;padding:0;display:grid;place-content:center;justify-items:center;border-radius:50%;background:#231c2bcc;border:2px solid #f4ecdf;color:#f4ecdf;clip-path:none;box-shadow:none;transform:none;min-width:0;min-height:0;touch-action:none}
 html[data-duel] #actions button b{font:900 1em/1 "PingFang TC","Noto Sans TC",sans-serif}
 html[data-duel] #actions button kbd{position:static;font-size:11px;opacity:.75;margin-top:5px;border:0;background:none;color:inherit}
+/* The keys are pictures (duel-icons.js). */
+.key-icon{display:block;width:1em;height:1em;fill:currentColor}
+.key-icon .line{fill:none;stroke:currentColor;stroke-width:7;stroke-linecap:round}
+html[data-duel] #actions .sign{display:block;font-size:1.35em;line-height:1}
+html[data-duel] #strip .sign{font-size:1.25em}
+html[data-duel] #actions #strip{gap:0;padding:0}
+html[data-duel] #actions button kbd{line-height:1.2;padding:0;margin-top:3px}
+html[data-duel] #bloom .sign{font-size:1.25em}
+.duel-card .keys .key-icon{font-size:clamp(42px,8vh,64px)}
 html[data-duel] #bloom{width:96px!important;height:96px!important;font-size:38px;border-color:#c4e24a!important}
 html[data-duel] #boost{width:72px!important;height:72px!important;font-size:26px;right:108px!important}
 html[data-duel]:not([data-takes]) #strip{display:none!important}
-html[data-duel] #strip{pointer-events:auto;touch-action:none;width:72px!important;height:72px!important;font-size:26px;right:22px!important;bottom:108px!important;border-color:#ffc88a!important}
+html[data-duel] #strip{pointer-events:auto;touch-action:none;width:72px!important;height:72px!important;font-size:26px;right:22px!important;bottom:108px!important;border-color:#f4ecdf55!important;color:#f4ecdf66!important;background:#231c2b88!important;transition:color .12s,background .12s,border-color .12s}
+/* Something to be had: it is lit. Something big: it beats. With her hands full the same key throws. */
+html[data-duel] #strip.lit{color:#231c2b!important;background:#ffc88a!important;border-color:#fff3dc!important}
+html[data-duel] #strip.big{animation:key-beat .7s cubic-bezier(.3,0,.4,1) infinite}
+@keyframes key-beat{0%,100%{transform:none}30%{transform:scale(1.16)}}
+html[data-duel] #strip.full{color:#ffc88a!important;border-color:#ffc88a!important}
+html[data-duel] #strip:not(.full) .throw,html[data-duel] #strip.full .take{display:none!important}
+@media (prefers-reduced-motion:reduce){html[data-duel] #strip.big{animation:none}}
 html[data-duel] #boost i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(#231c2bcc calc(var(--left,0)*1turn),transparent 0)}
 html[data-duel] #actions button:active{background:#c4e24a;color:#231c2b}
 .duel-card{max-width:560px;text-align:center}
@@ -79,7 +95,10 @@ html[data-duel] #actions button:active{background:#c4e24a;color:#231c2b}
 .duel-card .keys em{font-style:normal;font-weight:700;font-size:clamp(14px,2.4vh,18px);line-height:1.45}
 @media (max-height:430px){#duel-hud .tip{bottom:14px}html[data-duel] #bloom{width:88px!important;height:88px!important}}
 
-html[data-duel]:not([data-touch]) #actions{display:none!important}
+/* With a keyboard or a gamepad only the third one is ever there, and only while it is lit. */
+html[data-duel]:not([data-touch]) :is(#boost,#bloom),html[data-duel]:not([data-touch]) #strip:not(.lit){display:none!important}
+html[data-duel]:not([data-touch]) #strip{pointer-events:none;bottom:0!important;right:0!important}
+html[data-duel]:not([data-touch]) #strip kbd{opacity:1;font-weight:800;margin-top:1px}
 html[data-duel-cut] #actions,html[data-duel-cut] #stick{opacity:0;transition:opacity .15s}
 @media (pointer:coarse){html[data-duel] #boost kbd,html[data-duel] #bloom kbd,html[data-duel] #strip kbd{display:none!important}html[data-duel] body.gamepad :is(#boost,#bloom,#strip) kbd{display:block!important}.duel-card .keys kbd{display:none}}
 .duel-card .foes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 .9em}
@@ -298,6 +317,6 @@ html[data-duel-scene] #actions,html[data-duel-scene] #stick,html[data-duel-scene
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="duel-782b541e98db.js" defer></script>
+    <script src="duel-314e3cede725.js" defer></script>
   </body>
 </html>
