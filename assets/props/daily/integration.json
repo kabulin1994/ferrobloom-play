@@ -1,0 +1,154 @@
+{
+  "batch": "B",
+  "idPrefix": "B",
+  "unit": "metre",
+  "items": [
+    {
+      "id": "B01",
+      "gameKey": "daily_tray",
+      "catalogKey": "tray",
+      "model": "models/B01-tray.glb",
+      "far": "far/B01-tray.glb",
+      "label": "鐵灰深托盤",
+      "recommendedMode": "carry",
+      "gripNote": "托住後緣，保持盤面水平。",
+      "possibleAction": "沿冰面滑行的投擲物，接觸點取前緣。",
+      "bottomOffsetM": 0.06796558201313019,
+      "spot": "社員食堂回收口"
+    },
+    {
+      "id": "B02",
+      "gameKey": "daily_luggage_cart",
+      "catalogKey": "luggage-cart",
+      "model": "models/B02-luggage-cart.glb",
+      "far": "far/B02-luggage-cart.glb",
+      "label": "行李推車",
+      "recommendedMode": "push",
+      "gripNote": "推把中點作為雙手基準，左右手可各偏移約 11 cm。",
+      "possibleAction": "雙手推行，沿地面滑行，前緣接觸。輪子與車體目前是靜態一體網格。",
+      "bottomOffsetM": 0.936699628829956,
+      "spot": "月台卸貨處",
+      "twoHandOffsetsM": [
+        [
+          -0.11,
+          0,
+          0
+        ],
+        [
+          0.11,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "B03",
+      "gameKey": "daily_frying_pan",
+      "catalogKey": "frying-pan",
+      "model": "models/B03-frying-pan.glb",
+      "far": "far/B03-frying-pan.glb",
+      "label": "平底鍋",
+      "recommendedMode": "swing",
+      "gripNote": "握木柄，鍋面朝向來襲方向。",
+      "possibleAction": "短距拍擊，可沿用單手格擋。",
+      "bottomOffsetM": 0.054999999701976776,
+      "spot": "值班室小廚房"
+    },
+    {
+      "id": "B04",
+      "gameKey": "daily_broom",
+      "catalogKey": "broom",
+      "model": "models/B04-broom.glb",
+      "far": "far/B04-broom.glb",
+      "label": "長柄掃帚",
+      "recommendedMode": "sweep",
+      "gripNote": "主手握靠近柄尾處，掃頭朝前。",
+      "possibleAction": "低位橫掃，另一隻手沿柄向前滑。",
+      "bottomOffsetM": 0.013021104969084263,
+      "spot": "神社掃具架"
+    },
+    {
+      "id": "B05",
+      "gameKey": "daily_bucket",
+      "catalogKey": "bucket",
+      "model": "models/B05-bucket.glb",
+      "far": "far/B05-bucket.glb",
+      "label": "小鐵桶",
+      "recommendedMode": "carry",
+      "gripNote": "握桶口邊緣，維持開口朝上。",
+      "possibleAction": "短拋或倒扣，沿用現有小物件物理。",
+      "bottomOffsetM": 0.12898994982242584,
+      "spot": "洗手台下層"
+    },
+    {
+      "id": "B06",
+      "gameKey": "daily_radio",
+      "catalogKey": "radio",
+      "model": "models/B06-radio.glb",
+      "far": "far/B06-radio.glb",
+      "label": "老式收音機",
+      "recommendedMode": "carry",
+      "gripNote": "把手收在機身背側，對照 GRIP。",
+      "possibleAction": "可以投擲或用來引開敵人。需要的音效另由主線依工作區規則處理。",
+      "bottomOffsetM": 0.13203422725200653,
+      "spot": "雪道播音室"
+    },
+    {
+      "id": "B07",
+      "gameKey": "daily_paddle",
+      "catalogKey": "paddle",
+      "model": "models/B07-paddle.glb",
+      "far": "far/B07-paddle.glb",
+      "label": "桌球拍",
+      "recommendedMode": "swing",
+      "gripNote": "木柄單手握，拍面向前。",
+      "possibleAction": "短距快速拍擊。",
+      "bottomOffsetM": 0.014999999664723873,
+      "spot": "休息室球桌旁"
+    },
+    {
+      "id": "B08",
+      "gameKey": "daily_cone",
+      "catalogKey": "cone",
+      "model": "models/B08-cone.glb",
+      "far": "far/B08-cone.glb",
+      "label": "交通錐",
+      "recommendedMode": "carry",
+      "gripNote": "握上端側壁，底座朝下。",
+      "possibleAction": "拋出後在冰上滑動，以底座做簡化碰撞。",
+      "bottomOffsetM": 0.39198940992355347,
+      "spot": "封路警戒線"
+    },
+    {
+      "id": "B09",
+      "gameKey": "daily_umbrella",
+      "catalogKey": "umbrella",
+      "model": "models/B09-umbrella.glb",
+      "far": "far/B09-umbrella.glb",
+      "label": "彎柄長傘",
+      "recommendedMode": "thrust",
+      "gripNote": "握直桿與鉤柄相接處，CONTACT 位在傘尖。",
+      "possibleAction": "收傘狀態，可用傘尖點刺、鉤柄勾取。未製作展傘姿態和骨架。",
+      "bottomOffsetM": 0.7799999713897705,
+      "spot": "入口傘架"
+    },
+    {
+      "id": "B10",
+      "gameKey": "daily_fire_hose",
+      "catalogKey": "fire-hose",
+      "model": "models/B10-fire-hose.glb",
+      "far": "far/B10-fire-hose.glb",
+      "label": "消防水帶",
+      "recommendedMode": "carry",
+      "gripNote": "主手握噴嘴，另一手托住整捲。",
+      "possibleAction": "可整捲拾取或投擲。軟管保持盤捲，只有靜態網格。伸展、牽引另需動態管線及動畫。",
+      "bottomOffsetM": 0.0765446126461029,
+      "spot": "消防櫃內",
+      "secondGripM": [
+        0.17,
+        0.41,
+        -0.04
+      ]
+    }
+  ]
+}

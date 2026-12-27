@@ -1,0 +1,25 @@
+{
+  "id": 2,
+  "name": "warehouse_fireHoseCabinet_wallMounted_a01",
+  "url": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/warehouse_fireHoseCabinet_wallMounted_a01",
+  "licence": "https://huggingface.co/datasets/nvidia/simready-assets/blob/main/warehouse_fireHoseCabinet_wallMounted_a01/.metadata/LICENSE.txt",
+  "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+  "source": "warehouse_fireHoseCabinet_wallMounted_a01/simready_usd/payloads/geometries.usd",
+  "sourceHash": "14bc6a9561ee12f49c7a0a1658dfc020879a20d62cfc4778e7fb80445ab3fbee",
+  "extractedComponents": [
+    40069,
+    14737,
+    41117,
+    40584,
+    8658,
+    9102,
+    9612,
+    9966,
+    10141,
+    10626,
+    10718,
+    11309,
+    14768,
+    14978
+  ]
+}

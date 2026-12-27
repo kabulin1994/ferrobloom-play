@@ -1,0 +1,635 @@
+{
+  "schema": 1,
+  "units": "metre",
+  "up": "+Y",
+  "rightHanded": true,
+  "rootScale": [
+    1,
+    1,
+    1
+  ],
+  "origin": "GRIP",
+  "notes": "Sizes are metre-based, in the grip frame; use one uniform camera for reference. CONTACT is an approximate position, not a physics collider.",
+  "items": [
+    {
+      "id": "01",
+      "label": "鐵灰深托盤",
+      "key": "tray",
+      "file": "models/B01-tray.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        -0.0030000000000000027,
+        -0.442
+      ],
+      "boundsM": [
+        [
+          -0.13386939465999603,
+          -0.06796558201313019,
+          -0.4428357481956482
+        ],
+        [
+          0.13344232738018036,
+          0.0033951885998249054,
+          0.0068460204638540745
+        ]
+      ],
+      "sizeMM": [
+        267.31201171875,
+        71.36100006103516,
+        449.6820068359375
+      ],
+      "maxSpanMM": 449.6818,
+      "reachM": 0.442848,
+      "triangles": 980,
+      "draws": 1,
+      "originalPoints": 3078,
+      "vertices": 599,
+      "bytes": 30680,
+      "spot": "社員食堂回收口",
+      "sha256": "9459d2f0bca90916f14f2691f37792d4fc59f1dbaa6c1b7083b367b5b76068ac",
+      "creator": "NVIDIA",
+      "title": "kitchenware_tray_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/kitchenware_tray_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "6ceffc7e2742219138fe065be9a5e8e4618b5afa12b3947b3861b25929ef6176",
+      "originalTriangles": 6152,
+      "originalGLB": "0994b59a108cb38313aee947e0ad2ade124f825e8ec94d379642262e23bbf57a",
+      "far": {
+        "file": "far/B01-tray.glb",
+        "triangles": 440,
+        "vertices": 276,
+        "bytes": 15808,
+        "sha256": "c4b0eff14a2e4e102d13dfeee67574bab08855a1b1b6b4d69a38f4f61f1a6699"
+      }
+    },
+    {
+      "id": "02",
+      "label": "行李推車",
+      "key": "luggage-cart",
+      "file": "models/B02-luggage-cart.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        -0.6767000000000001,
+        -1.1326
+      ],
+      "boundsM": [
+        [
+          -0.33572521805763245,
+          -0.936699628829956,
+          -1.2032697200775146
+        ],
+        [
+          0.33572521805763245,
+          0.01583181507885456,
+          0.015821916982531548
+        ]
+      ],
+      "sizeMM": [
+        671.4500122070312,
+        952.531005859375,
+        1219.092041015625
+      ],
+      "maxSpanMM": 1219.0916,
+      "reachM": 1.501555,
+      "triangles": 9899,
+      "draws": 1,
+      "originalPoints": 97893,
+      "vertices": 5953,
+      "bytes": 286164,
+      "spot": "月台卸貨處",
+      "sha256": "7d8c1d3701556cca78c426856ee2d7204f0fb64506305dab23b9013f0f846053",
+      "creator": "NVIDIA",
+      "title": "cart_luggage_platform_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/cart_luggage_platform_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "cb148a4b18d0057c40ca57db379df8e05c66338d7cdceeaa8dba1526447dbe7e",
+      "originalTriangles": 186990,
+      "originalGLB": "59e8448b6f998948151d2f025327979917bb27225633fbccb172050affd6cfec",
+      "far": {
+        "file": "far/B02-luggage-cart.glb",
+        "triangles": 3380,
+        "vertices": 2330,
+        "bytes": 116616,
+        "sha256": "64355b1fd1c9764d2ec81eea00c6dd833f0e1a9f5a51a6182707ac1509f06d54"
+      }
+    },
+    {
+      "id": "03",
+      "label": "平底鍋",
+      "key": "frying-pan",
+      "file": "models/B03-frying-pan.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        -0.023,
+        -0.375
+      ],
+      "boundsM": [
+        [
+          -0.13521505892276764,
+          -0.054999999701976776,
+          -0.375619113445282
+        ],
+        [
+          0.1352013200521469,
+          0.015770763158798218,
+          0.0693112388253212
+        ]
+      ],
+      "sizeMM": [
+        270.4159851074219,
+        70.77100372314453,
+        444.92999267578125
+      ],
+      "maxSpanMM": 444.9303,
+      "reachM": 0.376853,
+      "triangles": 2600,
+      "draws": 1,
+      "originalPoints": 9361,
+      "vertices": 1312,
+      "bytes": 66500,
+      "spot": "值班室小廚房",
+      "sha256": "81309f98511315a1aca1b6494bcf936f99b1a39e8aa9fb1b7940ad5f9b89b9a8",
+      "creator": "NVIDIA",
+      "title": "kitchenware_pan_b01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/kitchenware_pan_b01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "3f281785a834845d5a24c8cd7ad8d0511c906d8c01b84674be1a71cb5e8fa4d4",
+      "originalTriangles": 18672,
+      "originalGLB": "3ade07e09d2ba4157a3182399261764229117754c230d6db59341d1034b3ccf1",
+      "far": {
+        "file": "far/B03-frying-pan.glb",
+        "triangles": 940,
+        "vertices": 480,
+        "bytes": 26580,
+        "sha256": "431a5442d91d46fb28cc1cfa657f07b18d31548dd490d0db1b27d5bf26498c9a"
+      }
+    },
+    {
+      "id": "04",
+      "label": "長柄掃帚",
+      "key": "broom",
+      "file": "models/B04-broom.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        0.006500000000000001,
+        -0.7010000000000001
+      ],
+      "boundsM": [
+        [
+          -0.10359347611665726,
+          -0.013021104969084263,
+          -0.7022132277488708
+        ],
+        [
+          0.10306026041507721,
+          0.026176808401942253,
+          0.19756300747394562
+        ]
+      ],
+      "sizeMM": [
+        206.6540069580078,
+        39.198001861572266,
+        899.7760009765625
+      ],
+      "maxSpanMM": 899.7763,
+      "reachM": 0.703992,
+      "triangles": 3699,
+      "draws": 1,
+      "originalPoints": 15007,
+      "vertices": 2273,
+      "bytes": 107264,
+      "spot": "神社掃具架",
+      "sha256": "1ef61e092986c33a54413ef002dc9850388f7d3edf458024fe627993acf3e6b8",
+      "creator": "NVIDIA",
+      "title": "cleaning_broom_b01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/cleaning_broom_b01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "07b54eaa59c4e60030766ba4149348afc9862f4d907216605ff2b8e45aefde38",
+      "originalTriangles": 28066,
+      "originalGLB": "8fc571897ffd0370a436175f3b31ff724f687f6597e9b5b4c3fe3940a85f5a21",
+      "far": {
+        "file": "far/B04-broom.glb",
+        "triangles": 1249,
+        "vertices": 1027,
+        "bytes": 47704,
+        "sha256": "8b88dc492b4bfc3165ce50dc058af83e709d6c541b7d14df695cd2d1acfb569c"
+      }
+    },
+    {
+      "id": "05",
+      "label": "小鐵桶",
+      "key": "bucket",
+      "file": "models/B05-bucket.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        -0.129,
+        -0.134
+      ],
+      "boundsM": [
+        [
+          -0.07877177000045776,
+          -0.12898994982242584,
+          -0.15480804443359375
+        ],
+        [
+          0.07877177000045776,
+          0.002310120267793536,
+          0.002877613063901663
+        ]
+      ],
+      "sizeMM": [
+        157.54400634765625,
+        131.3000030517578,
+        157.68600463867188
+      ],
+      "maxSpanMM": 157.6857,
+      "reachM": 0.184893,
+      "triangles": 3960,
+      "draws": 1,
+      "originalPoints": 42262,
+      "vertices": 1990,
+      "bytes": 98608,
+      "spot": "洗手台下層",
+      "sha256": "d70ed52ed856471d7c329ebf1165aa46a652122be2078b8332103c3505ce8a91",
+      "creator": "NVIDIA",
+      "title": "cleaning_bucket_iron_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/cleaning_bucket_iron_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "a70407a7d910f43da72f0ede52e7b76fa5c3bdfe4b616bbc2a410ca3c064b473",
+      "originalTriangles": 84504,
+      "originalGLB": "f4f6f6edced29f8c8c7d811649099c91a53132c8ce3c72459177f357c220495a",
+      "far": {
+        "file": "far/B05-bucket.glb",
+        "triangles": 2020,
+        "vertices": 1020,
+        "bytes": 52048,
+        "sha256": "eb20c6d31a35b919437e3d740f8a1a14156c0d8f36cde3fe4291a9f097a291f5"
+      }
+    },
+    {
+      "id": "06",
+      "label": "老式收音機",
+      "key": "radio",
+      "file": "models/B06-radio.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        -0.035500000000000004,
+        0.1258
+      ],
+      "boundsM": [
+        [
+          -0.26557520031929016,
+          -0.13203422725200653,
+          -0.009479890577495098
+        ],
+        [
+          0.26557520031929016,
+          0.1316763162612915,
+          0.12672121822834015
+        ]
+      ],
+      "sizeMM": [
+        531.1500244140625,
+        263.71099853515625,
+        136.2010040283203
+      ],
+      "maxSpanMM": 531.1504,
+      "reachM": 0.299708,
+      "triangles": 11789,
+      "draws": 1,
+      "originalPoints": 492363,
+      "vertices": 9177,
+      "bytes": 419192,
+      "spot": "雪道播音室",
+      "sha256": "12d13fe08116be3da6e7b2a18bf983993c3e62410bfb4e2b74a0225191619d68",
+      "creator": "NVIDIA",
+      "title": "appliance_radio_old_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/appliance_radio_old_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "18992990bb1d8ca3bb3a0f8312f1c320b91792b71bc96bb2ca284ef5e03926a1",
+      "originalTriangles": 981914,
+      "originalGLB": "4d1d51d85f101a39b4421267ff9f2098d64d25a9cb8c9e47e948ce200833094f",
+      "far": {
+        "file": "far/B06-radio.glb",
+        "triangles": 3727,
+        "vertices": 3233,
+        "bytes": 156832,
+        "sha256": "9aae553aec02acf8b355f6cadd43aa413dc1c08cc4dbc82b78bb3b61b9a18cbb"
+      }
+    },
+    {
+      "id": "07",
+      "label": "桌球拍",
+      "key": "paddle",
+      "file": "models/B07-paddle.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0.187,
+        0.0010000000000000009,
+        0
+      ],
+      "boundsM": [
+        [
+          -0.05602431669831276,
+          -0.014999999664723873,
+          -0.07620704174041748
+        ],
+        [
+          0.20575782656669617,
+          0.01612764224410057,
+          0.07620704174041748
+        ]
+      ],
+      "sizeMM": [
+        261.7820129394531,
+        31.128000259399414,
+        152.41400146484375
+      ],
+      "maxSpanMM": 261.7821,
+      "reachM": 0.205792,
+      "triangles": 1930,
+      "draws": 1,
+      "originalPoints": 2097,
+      "vertices": 1265,
+      "bytes": 60352,
+      "spot": "休息室球桌旁",
+      "sha256": "fc57170f473ae04ac0856e8d95f9f09cb83ec364d62f5a89a0321c501ce6b5ec",
+      "creator": "NVIDIA",
+      "title": "misc_toy_pongPaddle_bat_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/misc_toy_pongPaddle_bat_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "9bdfc1ea511079946e1e7eea8bc9f331d32b5e8825632c12af7d7555e4954fe3",
+      "originalTriangles": 4182,
+      "originalGLB": "931b0c9b1b6875f2cd991fbbd2d2235560ef69716a96634a4fb4bdb87155d00b",
+      "far": {
+        "file": "far/B07-paddle.glb",
+        "triangles": 934,
+        "vertices": 654,
+        "bytes": 32372,
+        "sha256": "ee9f70b7628fa04e356cf5b3f57640de92de0b66ad550af8851e42fa1c55e7ab"
+      }
+    },
+    {
+      "id": "08",
+      "label": "交通錐",
+      "key": "cone",
+      "file": "models/B08-cone.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        -0.023,
+        -0.382,
+        -0.128
+      ],
+      "boundsM": [
+        [
+          -0.1513800024986267,
+          -0.39198940992355347,
+          -0.12842024862766266
+        ],
+        [
+          0.10540983080863953,
+          0.06470858305692673,
+          0.12836958467960358
+        ]
+      ],
+      "sizeMM": [
+        256.7900085449219,
+        456.697998046875,
+        256.7900085449219
+      ],
+      "maxSpanMM": 456.698,
+      "reachM": 0.428024,
+      "triangles": 1420,
+      "draws": 1,
+      "originalPoints": 8546,
+      "vertices": 902,
+      "bytes": 45204,
+      "spot": "封路警戒線",
+      "sha256": "4e84a89669eb63da4ce7753d4a60763dd30897d388fe2dc19a38e4528d2c989e",
+      "creator": "NVIDIA",
+      "title": "construction_trafficCone_18inch_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/construction_trafficCone_18inch_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "1efb2639c3cf4b811bbcd86f7c4cd6d244fda3596c900e9c2c5a6ea5f63ba995",
+      "originalTriangles": 16788,
+      "originalGLB": "50157d33406f343df9945a14e022217f7280a43fe0859ace1039cc25d1ca10db",
+      "far": {
+        "file": "far/B08-cone.glb",
+        "triangles": 780,
+        "vertices": 502,
+        "bytes": 26960,
+        "sha256": "cc6e42208b45d1bd22c9169e53604f20033e13a673da994f86c769013b779d55"
+      }
+    },
+    {
+      "id": "09",
+      "label": "彎柄長傘",
+      "key": "umbrella",
+      "file": "models/B09-umbrella.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        -0.78,
+        0
+      ],
+      "boundsM": [
+        [
+          -0.09470000118017197,
+          -0.7799999713897705,
+          -0.043123673647642136
+        ],
+        [
+          0.043123673647642136,
+          0.08730000257492065,
+          0.043123673647642136
+        ]
+      ],
+      "sizeMM": [
+        137.82400512695312,
+        867.2999877929688,
+        86.24700164794922
+      ],
+      "maxSpanMM": 867.3,
+      "reachM": 0.780004,
+      "triangles": 3949,
+      "draws": 1,
+      "originalPoints": 6036,
+      "vertices": 2601,
+      "bytes": 122704,
+      "spot": "入口傘架",
+      "sha256": "ddd1319a249582c6f9b07b9693b8114c8d9d227b9d12b4ad1e0f5c749c8e46c1",
+      "creator": "FERROBLOOM",
+      "title": "Closed hook-handle commuter umbrella",
+      "source": "provenance/umbrella.py",
+      "license": "Original project asset",
+      "snapshot": "original-01",
+      "sourceSHA256": "f6ca5ef661beb55261ffde8a67b0cb0585b3940753a7e4e4c578eee0a3f9e3cb",
+      "originalTriangles": 11584,
+      "originalGLB": "de258624c8b147750efa0d49c53681b4e70c1ea5454c189a89c2910dce7bdcfb",
+      "far": {
+        "file": "far/B09-umbrella.glb",
+        "triangles": 1244,
+        "vertices": 973,
+        "bytes": 47852,
+        "sha256": "feb03e5118724fcb94f7180ea018316d4d7488375873e7d4b0f059099f085698"
+      }
+    },
+    {
+      "id": "10",
+      "label": "消防水帶",
+      "key": "fire-hose",
+      "file": "models/B10-fire-hose.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        -0.07654500000000003,
+        0
+      ],
+      "boundsM": [
+        [
+          -0.05148213356733322,
+          -0.0765446126461029,
+          -0.09133213013410568
+        ],
+        [
+          0.37690073251724243,
+          0.42898741364479065,
+          0.01837572269141674
+        ]
+      ],
+      "sizeMM": [
+        428.38299560546875,
+        505.5320129394531,
+        109.70800018310547
+      ],
+      "maxSpanMM": 505.532,
+      "reachM": 0.495436,
+      "triangles": 7179,
+      "draws": 1,
+      "originalPoints": 14321,
+      "vertices": 3740,
+      "bytes": 182496,
+      "spot": "消防櫃內",
+      "sha256": "9671ed495d62a39b8b32932bc48227dc073a7a236e7b98e59228a89a4f52fffc",
+      "creator": "NVIDIA",
+      "title": "warehouse_fireHoseCabinet_wallMounted_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/warehouse_fireHoseCabinet_wallMounted_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "14bc6a9561ee12f49c7a0a1658dfc020879a20d62cfc4778e7fb80445ab3fbee",
+      "originalTriangles": 27957,
+      "originalGLB": "12a43a661887b9d1df08bc9cea282f7cad19801a076aaaa0e861a528635a3c87",
+      "far": {
+        "file": "far/B10-fire-hose.glb",
+        "triangles": 2299,
+        "vertices": 1238,
+        "bytes": 63136,
+        "sha256": "30a37475943e42f5fc27569df5bb2d706aac6af56b98d0ae7bbf11665c601555"
+      }
+    }
+  ]
+}

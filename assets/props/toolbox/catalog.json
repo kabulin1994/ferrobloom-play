@@ -1,0 +1,635 @@
+{
+  "schema": 1,
+  "units": "metre",
+  "up": "+Y",
+  "rightHanded": true,
+  "rootScale": [
+    1,
+    1,
+    1
+  ],
+  "origin": "GRIP",
+  "notes": "Sizes are metre-based, in the grip frame; use one uniform camera for reference. CONTACT is an approximate position, not a physics collider. Use file for held items, far.file for distant pickups. sourcePointCount and originalTriangles describe the high-resolution input.",
+  "items": [
+    {
+      "id": "01",
+      "label": "工業大錘",
+      "key": "sledge",
+      "file": "models/01-sledge.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        -0.0648,
+        0.29400000000000004,
+        0
+      ],
+      "boundsM": [
+        [
+          -0.06480462849140167,
+          -0.07807473838329315,
+          -0.022636737674474716
+        ],
+        [
+          0.07328005880117416,
+          0.31638941168785095,
+          0.02256755903363228
+        ]
+      ],
+      "sizeMM": [
+        138.0850067138672,
+        394.4639892578125,
+        45.20399856567383
+      ],
+      "maxSpanMM": 394.4641,
+      "reachM": 0.322466,
+      "triangles": 4000,
+      "draws": 1,
+      "vertices": 2010,
+      "bytes": 104280,
+      "spot": "鳥居前的維修箱",
+      "sha256": "73b60c247998cadb0551eedb280459c760962e976a823126dcaee9aea718d49f",
+      "creator": "NVIDIA",
+      "title": "handTool_hammer_sledge_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/handTool_hammer_sledge_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "0609a6acd80955ff414648eac224c17a25278b461c03da79ca01deb58606c12f",
+      "originalTriangles": 70530,
+      "originalGLB": "f9cd43038f30c6bfafd734b16c7b9e795be14574e92a20e16a904ebcac2c6d14",
+      "far": {
+        "file": "far/01-sledge.glb",
+        "triangles": 920,
+        "vertices": 470,
+        "bytes": 30348,
+        "sha256": "3541da9bad3410b6a1d090fba93ee66e3618c78640b23208d71b5aa482c14303"
+      },
+      "sourcePointCount": 35275
+    },
+    {
+      "id": "02",
+      "label": "小撬棒",
+      "key": "prybar",
+      "file": "models/02-prybar.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        0.125,
+        0.0212
+      ],
+      "boundsM": [
+        [
+          -0.009999994188547134,
+          -0.04930409416556358,
+          -0.0017525594448670745
+        ],
+        [
+          0.010000018402934074,
+          0.12530408799648285,
+          0.022368278354406357
+        ]
+      ],
+      "sizeMM": [
+        20,
+        174.60800170898438,
+        24.121000289916992
+      ],
+      "maxSpanMM": 174.6082,
+      "reachM": 0.127534,
+      "triangles": 710,
+      "draws": 1,
+      "vertices": 387,
+      "bytes": 23968,
+      "spot": "廠房工具掛板",
+      "sha256": "dcc2393693a69f071a8b4fe97ef7757f66b3d1af5d5e9135b64455e24d07773f",
+      "creator": "NVIDIA",
+      "title": "handTool_pry_bar_hook_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/handTool_pry_bar_hook_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "c9083a2337d4dadf1ac88be26522281371f614bd1217185f19a51cb7c0587b6a",
+      "originalTriangles": 1422,
+      "originalGLB": "2b6fa28eb4e0eadbced3138edf281155672729818fea8c6f934a25e7bf093e8e",
+      "far": {
+        "file": "far/02-prybar.glb",
+        "triangles": 310,
+        "vertices": 171,
+        "bytes": 13784,
+        "sha256": "3f462cf3cfd362b9d9b041051bb58eab965489dc755d0e311d91bc39251cfc43"
+      },
+      "sourcePointCount": 713
+    },
+    {
+      "id": "03",
+      "label": "管鉗",
+      "key": "pipe-wrench",
+      "file": "models/03-pipe-wrench.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0.028,
+        0.305,
+        -0.0001999999999999988
+      ],
+      "boundsM": [
+        [
+          -0.05929692089557648,
+          -0.08874891698360443,
+          -0.0109382513910532
+        ],
+        [
+          0.09555355459451675,
+          0.34048229455947876,
+          0.01063605211675167
+        ]
+      ],
+      "sizeMM": [
+        154.85000610351562,
+        429.2309875488281,
+        21.573999404907227
+      ],
+      "maxSpanMM": 429.2312,
+      "reachM": 0.340892,
+      "triangles": 3600,
+      "draws": 1,
+      "vertices": 1817,
+      "bytes": 99212,
+      "spot": "冷卻管線旁",
+      "sha256": "b53aa1ab58bedf236d60ff89279b6c184484fe811e77993a6dc72323a734e739",
+      "creator": "NVIDIA",
+      "title": "handTool_wrench_pipe_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/handTool_wrench_pipe_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "5235b980ef5e8c5badf64c0b90d9fca966aa53ef7bf3ff509570164a6a29ded2",
+      "originalTriangles": 25058,
+      "originalGLB": "5d2e55456e1bc3ea0c8016697f8b2891c0d38c702d6cc9247ff808dac2ca8f4f",
+      "far": {
+        "file": "far/03-pipe-wrench.glb",
+        "triangles": 847,
+        "vertices": 440,
+        "bytes": 33116,
+        "sha256": "d59d080e70e7674795abc0144c639f3d30c0cd36e398cef835e43aa75d2c3c26"
+      },
+      "sourcePointCount": 12567
+    },
+    {
+      "id": "04",
+      "label": "鋼絲鉗",
+      "key": "pliers",
+      "file": "models/04-pliers.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        0.14,
+        -9.99999999999994e-05
+      ],
+      "boundsM": [
+        [
+          -0.03439407795667648,
+          -0.048608846962451935,
+          -0.013329840265214443
+        ],
+        [
+          0.03450668975710869,
+          0.140848308801651,
+          0.013026494532823563
+        ]
+      ],
+      "sizeMM": [
+        68.9010009765625,
+        189.45700073242188,
+        26.356000900268555
+      ],
+      "maxSpanMM": 189.4572,
+      "reachM": 0.140986,
+      "triangles": 4200,
+      "draws": 1,
+      "vertices": 2775,
+      "bytes": 131308,
+      "spot": "配電盤旁",
+      "sha256": "9fc9e0daa6b39e2d8017bb496b436301d9498c9c52e5dfa91242452749b92e4d",
+      "creator": "NVIDIA",
+      "title": "handTool_pliers_combination_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/handTool_pliers_combination_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "20f52170b08fd9dd029dd6d9013478a5faf943e3ee19c9f2211054489e94c5b6",
+      "originalTriangles": 73194,
+      "originalGLB": "ce697a15f9f7dc8ebc5b0edc4f17e2f1fee68106758197cedfdf113782d41a66",
+      "far": {
+        "file": "far/04-pliers.glb",
+        "triangles": 960,
+        "vertices": 701,
+        "bytes": 37188,
+        "sha256": "5f0607290b0a8f27017bae36a13c48b32c1017fd5397b5181b59ea682a14d9fe"
+      },
+      "sourcePointCount": 36657
+    },
+    {
+      "id": "05",
+      "label": "十字起子",
+      "key": "phillips",
+      "file": "models/05-phillips.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        0.14453000000000002,
+        0
+      ],
+      "boundsM": [
+        [
+          -0.017017710953950882,
+          -0.04341961070895195,
+          -0.016228804364800453
+        ],
+        [
+          0.016926970332860947,
+          0.14452986419200897,
+          0.016166141256690025
+        ]
+      ],
+      "sizeMM": [
+        33.94499969482422,
+        187.94900512695312,
+        32.39500045776367
+      ],
+      "maxSpanMM": 187.9495,
+      "reachM": 0.14453,
+      "triangles": 2100,
+      "draws": 1,
+      "vertices": 1679,
+      "bytes": 85516,
+      "spot": "開蓋的零件盒",
+      "sha256": "735afb4564e3c149fcdb66a9826b07b75ebcb348b40b3f424152008ade95a446",
+      "creator": "NVIDIA",
+      "title": "handTool_screwdriver_phillips_ph2_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/handTool_screwdriver_phillips_ph2_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "1eecdb4bab34e043e9855d939fd9c1561d0a041fbeb9a75f0a9d44f5991f541e",
+      "originalTriangles": 43430,
+      "originalGLB": "2a05fa20ec9e358f31931b89909df3c68aecb4ae3abbddb4ff783816a0e98e20",
+      "far": {
+        "file": "far/05-phillips.glb",
+        "triangles": 539,
+        "vertices": 492,
+        "bytes": 33408,
+        "sha256": "669cc6000cbc4d1eba662fbfadbfed2a7318401e229358e6e5f09e6f02061d3f"
+      },
+      "sourcePointCount": 22753
+    },
+    {
+      "id": "06",
+      "label": "充電電鑽",
+      "key": "drill",
+      "file": "models/06-drill.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        0.0886,
+        -0.14600000000000002
+      ],
+      "boundsM": [
+        [
+          -0.03178749233484268,
+          -0.10799189656972885,
+          -0.14598974585533142
+        ],
+        [
+          0.031600892543792725,
+          0.11997880786657333,
+          0.07915768027305603
+        ]
+      ],
+      "sizeMM": [
+        63.38800048828125,
+        227.9709930419922,
+        225.14700317382812
+      ],
+      "maxSpanMM": 227.9707,
+      "reachM": 0.172218,
+      "triangles": 8800,
+      "draws": 1,
+      "vertices": 5194,
+      "bytes": 252956,
+      "spot": "閘門檢修台",
+      "sha256": "d0a52a215d3baf19298d9019bf32fcbf0f8bcd4a3f7d8bacb9d29f507b28ced8",
+      "creator": "NVIDIA",
+      "title": "powerTool_drill_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/powerTool_drill_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "87c5fdd432b16d02d949563a6ecec576106c44659e677a41eea02ebb22489490",
+      "originalTriangles": 230950,
+      "originalGLB": "bbd4b677c4228f86d6a8eb961cb992253614e2b06fbaf97e9b9497abf9857f27",
+      "far": {
+        "file": "far/06-drill.glb",
+        "triangles": 2099,
+        "vertices": 1422,
+        "bytes": 76952,
+        "sha256": "4ba5c0ce5890e85603e95bebcc12ff3de8ced71cabf1992b95b28a9c19a3e31f"
+      },
+      "sourcePointCount": 119479
+    },
+    {
+      "id": "07",
+      "label": "手持砂輪機",
+      "key": "grinder",
+      "file": "models/07-grinder.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        0.30500000000000005,
+        -0.089
+      ],
+      "boundsM": [
+        [
+          -0.1964491456747055,
+          -0.11602561175823212,
+          -0.10699974000453949
+        ],
+        [
+          0.07064347714185715,
+          0.3051956593990326,
+          0.03516989201307297
+        ]
+      ],
+      "sizeMM": [
+        267.0929870605469,
+        421.22100830078125,
+        142.1699981689453
+      ],
+      "maxSpanMM": 421.2213,
+      "reachM": 0.317613,
+      "triangles": 8800,
+      "draws": 1,
+      "vertices": 5155,
+      "bytes": 258592,
+      "spot": "鍛造場工作台",
+      "sha256": "16c8fbea722cb0d8dffdbbdfb045007d5faea171d1c66c0344e1a016b0910ced",
+      "creator": "NVIDIA",
+      "title": "powerTool_grinder_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/powerTool_grinder_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "a63e16b7974498193d4c8fb94d50179920fde86b240911aee58df0a6888fc356",
+      "originalTriangles": 219916,
+      "originalGLB": "18746d0af7476fcdcefce575c9501a3ffd977a6eaac459223412e4290ef4c520",
+      "far": {
+        "file": "far/07-grinder.glb",
+        "triangles": 2098,
+        "vertices": 1331,
+        "bytes": 80712,
+        "sha256": "e78fae9895c54591740a10d5a46a30348854d7bee2ae9fa1eae57f786c11bad3"
+      },
+      "sourcePointCount": 111935
+    },
+    {
+      "id": "08",
+      "label": "往復鋸",
+      "key": "reciprocating-saw",
+      "file": "models/08-reciprocating-saw.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        0.217,
+        0.0108
+      ],
+      "boundsM": [
+        [
+          -0.019999993965029716,
+          -0.08010279387235641,
+          -0.020163480192422867
+        ],
+        [
+          0.02000001259148121,
+          0.21732430160045624,
+          0.04150230064988136
+        ]
+      ],
+      "sizeMM": [
+        40,
+        297.427001953125,
+        61.66600036621094
+      ],
+      "maxSpanMM": 297.4271,
+      "reachM": 0.217605,
+      "triangles": 4898,
+      "draws": 1,
+      "vertices": 2542,
+      "bytes": 130360,
+      "spot": "橋面維修區",
+      "sha256": "e5d4d7485ef20bc7654fe719c7bc27cb3857962ab646d847276a4d13d21156b0",
+      "creator": "NVIDIA",
+      "title": "powerTool_saw_reciprocating_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/powerTool_saw_reciprocating_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "ff4a8049d6d51cba6634542212720da1f09a7bdd45e03ada951ee7351cdd4e55",
+      "originalTriangles": 87936,
+      "originalGLB": "063929286c20ca58acde223d600783c4b545b0d3e4f5bd9e639787f8d1a8ff9d",
+      "far": {
+        "file": "far/08-reciprocating-saw.glb",
+        "triangles": 1541,
+        "vertices": 841,
+        "bytes": 48972,
+        "sha256": "1925226c93a50749bee899d615936d39242955f151812b3d2d74522eae57bbcf"
+      },
+      "sourcePointCount": 44953
+    },
+    {
+      "id": "09",
+      "label": "滅火器",
+      "key": "extinguisher",
+      "file": "models/09-extinguisher.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        -0.001,
+        -0.499,
+        0.056
+      ],
+      "boundsM": [
+        [
+          -0.0802009329199791,
+          -0.5,
+          -0.034005530178546906
+        ],
+        [
+          0.0639229565858841,
+          0.044846467673778534,
+          0.1579475700855255
+        ]
+      ],
+      "sizeMM": [
+        144.12399291992188,
+        544.8460083007812,
+        191.9530029296875
+      ],
+      "maxSpanMM": 544.8465,
+      "reachM": 0.514021,
+      "triangles": 5599,
+      "draws": 1,
+      "vertices": 3082,
+      "bytes": 153772,
+      "spot": "鍋爐房入口",
+      "sha256": "a7a816e758bbc605dd983084d4d542a27399600d8b759f5fb5d0ea4c68b9d9e0",
+      "creator": "NVIDIA",
+      "title": "fireExtinguisher_abc_a03",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/fireExtinguisher_abc_a03",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "338e37ec568125628aa95f9648ee6aebfe4a4e05f1421ee4eedf38f26c565238",
+      "originalTriangles": 109112,
+      "originalGLB": "99c5e1de47dc31b2e94735a66abe2ffeb074a0cafd8d320b81bf0fff842963ec",
+      "far": {
+        "file": "far/09-extinguisher.glb",
+        "triangles": 3379,
+        "vertices": 1880,
+        "bytes": 97176,
+        "sha256": "0e81446073da0685005c4fe61b6a229c2262997aa16d5eaa56aebc029fae0011"
+      },
+      "sourcePointCount": 55411
+    },
+    {
+      "id": "10",
+      "label": "無線熱風槍",
+      "key": "heat-gun",
+      "file": "models/10-heat-gun.glb",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "gripM": [
+        0,
+        0,
+        0
+      ],
+      "contactM": [
+        0,
+        0.11499999999999999,
+        -0.13
+      ],
+      "boundsM": [
+        [
+          -0.04524736851453781,
+          -0.1388872116804123,
+          -0.13061729073524475
+        ],
+        [
+          0.04524736851453781,
+          0.14900848269462585,
+          0.0896032303571701
+        ]
+      ],
+      "sizeMM": [
+        90.49500274658203,
+        287.89599609375,
+        220.2209930419922
+      ],
+      "maxSpanMM": 287.8957,
+      "reachM": 0.184369,
+      "triangles": 8897,
+      "draws": 1,
+      "vertices": 9981,
+      "bytes": 428572,
+      "spot": "結冰閥箱旁",
+      "sha256": "e75c5ed52bf20ab122675f62acb9475cb70d587a35f66e7d4892d93e918cbe8a",
+      "creator": "NVIDIA",
+      "title": "powerTool_heatGun_cordless_a01",
+      "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/main/powerTool_heatGun_cordless_a01",
+      "license": "CC BY 4.0",
+      "snapshot": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+      "sourceSHA256": "9c559ead44a54220a2422bf6cb71e70b45a305aac7d06467b45984a97ad6f4ff",
+      "originalTriangles": 305897,
+      "originalGLB": "3ca0130032635bcc2c8b9e63c16331740539e8470ed967d1e5757c5e8814c7ff",
+      "far": {
+        "file": "far/10-heat-gun.glb",
+        "triangles": 2091,
+        "vertices": 2150,
+        "bytes": 105812,
+        "sha256": "a97d30b379a95c5c9d270407373e35ef1596c79a3683a3a980d33e32955e3b6e"
+      },
+      "sourcePointCount": 152861
+    }
+  ]
+}
