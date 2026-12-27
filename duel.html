@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-duel lang="zh-Hant">
   <head>
-    <meta name="ferrobloom-source" content="0ff387b5cd21" />
+    <meta name="ferrobloom-source" content="cb9f841f002a" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -56,6 +56,11 @@ html[data-touch] #duel-hud .me{bottom:auto;top:max(14px,env(safe-area-inset-top)
 #duel-hud .me.away{opacity:0}
 #duel-hud .me .bar{margin-top:6px}
 #duel-hud .me .bar i{background:#c4e24a}
+/* Rounds left in a gun she has picked up: at the far end over her bar, a cartridge before the number. */
+#duel-hud .rounds{position:absolute;right:0;top:0;font-size:clamp(17px,3vh,25px);line-height:1;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:.02em;text-shadow:0 1px 0 #231c2b,0 0 6px #231c2b}
+#duel-hud .rounds[hidden]{display:none}
+#duel-hud .rounds::before{content:"";display:inline-block;width:.24em;height:.74em;margin-right:.36em;background:#ffc88a;clip-path:polygon(50% 0,100% 28%,100% 100%,0 100%,0 28%);filter:drop-shadow(0 0 1px #231c2b)}
+#duel-hud .rounds.few{color:#ee7a3c}
 #duel-hud .me.low .bar i{background:#ee7a3c}
 #duel-hud .tip{position:absolute;left:50%;bottom:9vh;transform:translateX(-50%);margin:0;padding:.45em 1.1em;background:#231c2bcc;font-size:clamp(14px,2.5vh,20px);font-weight:700;letter-spacing:.06em;white-space:nowrap}
 #duel-hud .tip:empty{display:none}
@@ -357,6 +362,6 @@ html[data-touch] #duel-hud .arm-found{bottom:auto;top:calc(max(14px,env(safe-are
       </div>
     </aside>
     <script src="squad-shell-72a70a6ddc1a.js" defer></script>
-    <script src="duel-0ff387b5cd21.js" defer></script>
+    <script src="duel-cb9f841f002a.js" defer></script>
   </body>
 </html>
